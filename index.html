@@ -647,7 +647,7 @@ html.lt-on .page { padding-bottom: var(--lt-min, 56px); }
 .lt-pocket path { fill: var(--env-c, #ececec); }
 .lt-seal { top: var(--lt-d, 44px); transform: translate(-50%, -50%); }
 /* Cover photo: matted frame, outer edge = date line width */
-.cover.editorial .ph { width: 184px; box-shadow: 0 0 0 8px #fafafa, 0 0 3px 8px #d7d7d7; margin-top: calc(clamp(20px, 4svh, 34px) + 8px); margin-bottom: 8px; }
+.cover.editorial .ph { width: 200px; box-shadow: none; margin-top: clamp(20px, 4svh, 34px); margin-bottom: 0; }
 
 /* Pocket edge: hairline instead of shadow, no seal */
 .lt-pocket { filter: none; }
@@ -674,7 +674,7 @@ section.tint .cal .on span { position: relative; overflow: visible; background: 
 /* Calendar rules: trim to the 일–토 glyph edges */
 .cal { border-top: 0; border-bottom: 0; background: linear-gradient(rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.18)) 50% 0 / calc(100% * 6 / 7 + 0.79em) 1px no-repeat, linear-gradient(rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.18)) 50% 100% / calc(100% * 6 / 7 + 0.79em) 1px no-repeat; }
 /* Ending photo: same matted frame as the cover */
-.ending .ph { width: 184px; box-shadow: 0 0 0 8px #fafafa, 0 0 3px 8px #d7d7d7; margin-top: calc(34px + 8px); }
+.ending .ph { width: 200px; box-shadow: none; margin-top: 0; }
 .ending > .wrap { margin-top: 44px; }
 .ending-title { font-size: min(40px, 10.4vw); }
 
@@ -685,6 +685,19 @@ section.tint .cal .on span { position: relative; overflow: visible; background: 
 html.lt-on .cover.editorial { padding-top: 34px; padding-bottom: calc(var(--cover-h, 100svh) * 0.19); }
 /* Short screens (in-app browsers): shrink the photo so the date never slips under the pocket */
 html.lt-on .cover.editorial .ph { width: max(120px, min(184px, calc(var(--cover-h, 100svh) * 0.81 - 319px))); }
+
+/* Two photos above the invitation title */
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; width: 100%; max-width: 350px; margin: 0 auto 56px; }
+.duo .ph { aspect-ratio: 1; overflow: hidden; background: #e8e8e8; }
+.duo .ph > img { object-position: 50% 30%; }
+.duo .ph-label { left: 0; right: 0; top: 50%; transform: translateY(-50%); white-space: normal; padding: 0 8px; font-size: 11px; color: #9a9a9a; text-align: center; }
+
+/* 9:16 portrait tiles for the gallery and the two invitation photos */
+.pb-item { aspect-ratio: 3 / 4; }
+.pb-page.on { gap: 0; }
+.pb-item img { width: 100%; height: 100%; object-fit: cover; }
+.duo .ph { aspect-ratio: 3 / 4; }
+.ending .ph { margin-top: 0; }
 </style>
 </head>
 <body>
@@ -703,6 +716,10 @@ html.lt-on .cover.editorial .ph { width: max(120px, min(184px, calc(var(--cover-
 
 
   <section class="wrap" aria-labelledby="t-invite">
+    <div class="duo">
+      <div class="ph"><span class="ph-label">사진 자리 · photos/invite1.jpg</span><img src="photos/invite1.jpg" style="object-position: 62% 50%" alt="" onerror="this.remove()"></div>
+      <div class="ph"><span class="ph-label">사진 자리 · photos/invite2.jpg</span><img src="photos/invite2.jpg" style="object-position: 55% 50%" alt="" onerror="this.remove()"></div>
+    </div>
     <h2 class="title" id="t-invite"><span class="en">Invitation</span><span class="kr">저희, 결혼합니다</span></h2>
     <p class="body-text">서로의 곁이 가장 편안한 두 사람이
 이제 평생을 함께하려 합니다.
@@ -734,7 +751,7 @@ html.lt-on .cover.editorial .ph { width: max(120px, min(184px, calc(var(--cover-
 
 
   <section class="wrap" aria-labelledby="t-gallery">
-    <h2 class="title" id="t-gallery"><span class="en">Photo Book</span><span class="kr">우리의 순간</span></h2>
+    <h2 class="title" id="t-gallery"><span class="en">Gallery</span><span class="kr">갤러리</span></h2>
     <div class="pbook" id="gallery">
       <div class="pb-nav">
         <button type="button" class="pb-arrow" id="pb-prev" aria-label="이전 페이지">&lsaquo;</button>
@@ -783,7 +800,6 @@ html.lt-on .cover.editorial .ph { width: max(120px, min(184px, calc(var(--cover-
   </section>
 
   <section class="ending" aria-label="맺음말">
-    <p class="ending-title" aria-hidden="true">Thank you</p>
     <div class="ph"><span class="ph-label">마무리 사진 자리 · photos/ending.jpg</span><img src="photos/ending.jpg" alt="" onerror="this.remove()"></div>
     <div class="wrap">
       <p class="quote">함께 걸어온 날보다<br>함께 걸어갈 날이 더 많기에<br>오늘의 약속을 오래 아끼겠습니다.<cite>재형 · 예솔</cite></p>
