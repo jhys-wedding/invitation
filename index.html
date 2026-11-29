@@ -693,6 +693,8 @@ html.lt-on .cover.editorial .ph { width: max(120px, min(184px, calc(var(--cover-
 .ending .ph { margin-top: 0; }
 /* Vertical line above the ending photo (same as between sections) */
 .ending > .vline { flex: none; margin: 0 auto 56px; }
+/* Gallery: '+N More' over the 9th tile when there are more photos */
+.pb-more { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(0, 0, 0, 0.35); color: #fff; font-family: var(--mono); font-size: 14px; letter-spacing: 0.02em; pointer-events: none; }
 </style>
 </head>
 <body>
@@ -888,7 +890,7 @@ var CONFIG = {
   // 월은 실제보다 1 작게 (3월 → 2)
   WEDDING: new Date(2027, 2, 6, 12, 0),
   // 갤러리 사진: photos/01.jpg … (작은 미리보기는 photos/thumbs/ 에 같은 이름으로)
-  PHOTOS: ['01', '02', '03', '04', '05', '06', '07', '08', '09'].map(function (n) { return 'photos/' + n + '.jpg'; }),
+  PHOTOS: ['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12'].map(function (n) { return 'photos/' + n + '.jpg'; }),
   // tel 을 채우면 '연락하기' 버튼이 나타납니다
   CONTACTS: [
     { side: '신랑측', people: [
@@ -1012,9 +1014,9 @@ var CONFIG = {
 
   // Gallery + viewer
   var loaded = [];
-  // 앨범: 한 페이지 3x3 (9장), 정사각형 그리드
+  // 앨범: 3x3 (9장)만 보여주고, 사진이 더 있으면 9번째 칸에 '+N More' 표시 (누르면 전체 사진 보기)
   var pbPages = $('pb-pages'), pbDots = $('pb-dots'), pages = [], dots = [], pg = 0;
-  var perPage = 9, nPages = Math.ceil(CONFIG.PHOTOS.length / perPage);
+  var perPage = 9, nPages = 1, extra = Math.max(0, CONFIG.PHOTOS.length - perPage);
   for (var p = 0; p < nPages; p++) {
     var page = el('div', 'pb-page'), items = CONFIG.PHOTOS.slice(p * perPage, (p + 1) * perPage);
     items.forEach(function (src, k) {
@@ -1024,6 +1026,7 @@ var CONFIG = {
       var img = el('img'); img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.draggable = false; img.src = src.replace('photos/', 'photos/thumbs/');
       img.onload = function () { loaded[i] = true; };
       b.appendChild(img); b.addEventListener('click', function () { openViewer(CONFIG.PHOTOS, i, loaded); });
+      if (extra && k === perPage - 1) { b.appendChild(el('span', 'pb-more', '+' + extra + ' More')); b.setAttribute('aria-label', '사진 ' + (i + 1) + ' 크게 보기, 사진 ' + extra + '장 더 있음'); }
       page.appendChild(b);
     });
     pbPages.appendChild(page); pages.push(page);
@@ -1044,6 +1047,8 @@ var CONFIG = {
   pbPages.addEventListener('touchstart', function (e) { pbx = e.touches[0].clientX; }, { passive: true });
   pbPages.addEventListener('touchend', function (e) { if (pbx === null) return; var dx = e.changedTouches[0].clientX - pbx; pbx = null; if (Math.abs(dx) > 50) showPage(pg + (dx < 0 ? 1 : -1)); });
   if (nPages < 2) $('gallery').querySelector('.pb-nav').hidden = true;
+  // photos past the 9th have no tile; mark them viewable so the viewer shows them
+  for (var x = perPage; x < CONFIG.PHOTOS.length; x++) loaded[x] = true;
   // 사진이 화면에 들어올 때 한 장씩 아래에서 떠오름
   var pbItems = [].slice.call(pbPages.querySelectorAll('.pb-item'));
   if ('IntersectionObserver' in window) {
