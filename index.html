@@ -805,7 +805,7 @@ section[aria-labelledby="t-way"] { padding-bottom: 56px; }
     <span class="vline" aria-hidden="true"></span>
     <div class="ph"><span class="ph-label">마무리 사진 자리 · photos/ending.jpg</span><img src="photos/ending.jpg" alt="" onerror="this.remove()"></div>
     <div class="wrap">
-      <p class="quote">함께 걸어온 날보다<br>함께 걸어갈 날이 더 많기에<br>오늘의 약속을 오래 아끼겠습니다.<cite>재형 · 예솔</cite></p>
+      <p class="quote">새로운 시작을 잊지 않고<br>서로를 더 아끼며 살겠습니다.<cite>재형 · 예솔</cite></p>
     </div>
   </section>
 
@@ -884,7 +884,7 @@ section[aria-labelledby="t-way"] { padding-bottom: 56px; }
 <script>
 /* ===== 설정: 실제 정보로 바꾸는 곳 ===== */
 // 갤러리 사진을 바꾸면 이 숫자를 1 올리기 (휴대폰·브라우저에 남은 예전 사진 대신 새 사진을 불러옴)
-var PHOTO_VER = 3;
+var PHOTO_VER = 6;
 var CONFIG = {
   // Google Apps Script 웹 앱 URL (참석 회신·방명록 저장). 비워 두면 예시 모드.
   // 방명록 표시 여부. 다시 보이게 하려면 true 로 바꾸기
@@ -896,8 +896,8 @@ var CONFIG = {
   VENUE: { name: '엘타워 양재', query: '서울 서초구 강남대로 213', lat: 37.48238, lng: 127.035618 },
   // 월은 실제보다 1 작게 (3월 → 2)
   WEDDING: new Date(2027, 2, 6, 12, 0),
-  // 갤러리 사진: photos/01.jpg … 16.jpg (작은 미리보기는 photos/thumbs/ 에 같은 이름으로)
-  PHOTOS: Array.from({ length: 16 }, function (_, i) { return 'photos/' + String(i + 1).padStart(2, '0') + '.jpg?v=' + PHOTO_VER; }),
+  // 갤러리 사진: photos/01.jpg … 17.jpg (작은 미리보기는 photos/thumbs/ 에 같은 이름으로)
+  PHOTOS: Array.from({ length: 17 }, function (_, i) { return 'photos/' + String(i + 1).padStart(2, '0') + '.jpg?v=' + PHOTO_VER; }),
   // tel 을 채우면 '연락하기' 버튼이 나타납니다
   CONTACTS: [
     { side: '신랑측', people: [
