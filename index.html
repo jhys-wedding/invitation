@@ -896,8 +896,8 @@ var CONFIG = {
   VENUE: { name: '엘타워 양재', query: '서울 서초구 강남대로 213', lat: 37.48238, lng: 127.035618 },
   // 월은 실제보다 1 작게 (3월 → 2)
   WEDDING: new Date(2027, 2, 6, 12, 0),
-  // 갤러리 사진: photos/01.jpg … 17.jpg (작은 미리보기는 photos/thumbs/ 에 같은 이름으로)
-  PHOTOS: Array.from({ length: 17 }, function (_, i) { return 'photos/' + String(i + 1).padStart(2, '0') + '.jpg?v=' + PHOTO_VER; }),
+  // 갤러리 사진: photos/01.jpg … 16.jpg (작은 미리보기는 photos/thumbs/ 에 같은 이름으로)
+  PHOTOS: Array.from({ length: 16 }, function (_, i) { return 'photos/' + String(i + 1).padStart(2, '0') + '.jpg?v=' + PHOTO_VER; }),
   // tel 을 채우면 '연락하기' 버튼이 나타납니다
   CONTACTS: [
     { side: '신랑측', people: [
