@@ -1,0 +1,1358 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>재형 ♥ 예솔 결혼합니다</title>
+<meta name="description" content="3월 6일 토요일 낮 12시, 엘타워 6층 그레이스홀">
+<meta property="og:title" content="재형 ♥ 예솔 결혼합니다">
+<meta property="og:description" content="3월 6일 토요일 낮 12시, 엘타워 6층 그레이스홀">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jhys-wedding.github.io/invitation/0306/">
+<meta property="og:image" content="https://jhys-wedding.github.io/invitation/og.jpg?v=4">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Marcellus&family=Courier+Prime&family=Lora:ital@1&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+/* Layout: one 430px column on a blush-gray ground; each section centered, English title over Korean subtitle */
+:root {
+  --ground: #ffffff;
+  --paper: #ffffff;
+  --ink: #1a1a1a;
+  --text: #4d4c4c;
+  --muted: #686362;
+  --line: #e0e0e0;
+  --rose: #000000;
+  --wine: #000000;
+  --kr: "Gowun Batang", "Iropke Batang", "Nanum Myeongjo", serif;
+  --en: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", sans-serif;
+  --en-cover: "Pretendard Variable", Pretendard, sans-serif;
+  --grotesk: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --ui: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", sans-serif;
+  --script: "Mrs Saint Delafield", cursive;
+  --paper-tex: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35  0 0 0 0 0.32  0 0 0 0 0.28  0 0 0 0.16 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --title-sub: "Pretendard Variable", Pretendard, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { background: var(--paper-tex), #ffffff; -webkit-text-size-adjust: 100%; touch-action: pan-x pan-y; }
+body {
+  font-variant-numeric: lining-nums;
+  margin: 0;
+  background: var(--paper-tex), #ffffff;
+  color: var(--text);
+  font-family: var(--kr);
+  font-size: 14px;
+  line-height: 1.9;
+  -webkit-font-smoothing: antialiased;
+  word-break: keep-all;
+}
+::selection { background: var(--rose); color: #fff; }
+:focus-visible { outline: 2px solid var(--rose); outline-offset: 3px; }
+button { font: inherit; color: inherit; cursor: pointer; }
+a { color: inherit; }
+
+.page { max-width: 430px; margin: 0 auto; background: var(--paper-tex), var(--ground); min-height: 100vh; overflow: hidden; }
+.wrap {
+  padding-left: max(28px, env(safe-area-inset-left, 0px));
+  padding-right: max(28px, env(safe-area-inset-right, 0px));
+}
+.sample { margin: 0; padding-block: 8px; font-family: var(--kr); font-size: 12px; color: var(--muted); text-align: center; background: var(--paper); }
+
+/* Photo slots: an <img> sits over the placeholder and removes itself when the file is missing */
+.ph { position: relative; background: linear-gradient(180deg, #d9d2d4 0%, #c9c0c2 100%); overflow: hidden; }
+.ph > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.cover .ph > img { object-position: 52% center; }
+/* Light cover: for bright studio photos, ink text sits low over the veil */
+.cover.light { color: var(--ink); }
+.cover.light::after { background: linear-gradient(180deg, rgba(255,255,255,0) 72%, rgba(255,255,255,0.6) 88%, #fff 100%); }
+.cover.light .lettering { top: auto; bottom: 150px; left: 6%; right: auto; width: 62%; font-size: min(17vw, 74px); text-align: left; color: rgba(58, 46, 50, 0.9); text-shadow: 0 0 18px rgba(255, 255, 255, 0.7); }
+.cover.light .lettering span:nth-child(1) { margin-right: 0; }
+.cover.light .lettering span:nth-child(2) { margin-left: 12%; }
+.cover.light .lettering span:nth-child(3) { margin-left: 6%; }
+.cover.light .cover-info .names, .cover.light .cover-info .when { color: #2b2326; }
+.cover.light .scroll-hint { background: rgba(26, 26, 26, 0.15); }
+.cover.light .scroll-hint::after { background: var(--ink); }
+.ph-label { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font-family: var(--kr); font-size: 12px; color: #5e5759; white-space: nowrap; }
+
+/* Cover title (reference: 39px script, 2px tracking / 14px italic, 0.5px tracking) */
+.cover-title { position: absolute; left: 0; right: 0; top: 50%; z-index: 1; text-align: center; color: #111; animation: ink 2.2s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.cover-title p { margin: 0; text-shadow: 0 0 16px rgba(255, 255, 255, 0.7); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.cover-title .t1 { font-family: var(--display); font-size: min(50px, 12.8vw); font-weight: 400; letter-spacing: 0.5px; line-height: 1.2; white-space: nowrap; }
+.cover-title .t2 { margin-top: 0; font-family: var(--display); font-weight: 400; font-size: min(28px, 7.2vw); letter-spacing: 0.5px; line-height: 1.3; white-space: nowrap; }
+/* Cover */
+.cover { position: relative; height: min(var(--cover-h, 100svh), 760px); min-height: 560px; color: #efefef; overflow: hidden; }
+.cover .ph > img { transform-origin: 52% 45%; will-change: transform; }
+.cover .ph { position: absolute; inset: 0; background: linear-gradient(180deg, #6d6466 0%, #4a4244 100%); }
+.cover .ph-label { color: #d8d2d3; top: 64%; }
+.cover::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(20,16,17,0.55) 100%); pointer-events: none; }
+.lettering {
+  position: absolute; left: 0; right: 0; top: 6%; z-index: 1; margin: 0;
+  font-family: var(--script); font-weight: 400; font-size: min(23vw, 100px); line-height: 0.8;
+  color: rgba(255, 255, 255, 0.92); text-align: center; transform: rotate(-6deg);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.18);
+  animation: ink 2.2s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.lettering span { display: block; }
+.lettering span:nth-child(1) { margin-right: 42%; }
+.lettering span:nth-child(3) { margin-left: 14%; }
+@keyframes ink { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+.cover-info { position: absolute; left: 0; right: 0; bottom: 44px; z-index: 1; text-align: center; font-family: var(--en-cover); }
+.cover-info .names { margin: 0; font-family: var(--kr); font-size: 20px; font-weight: 400; letter-spacing: 0.06em; }
+.cover-info .when { margin: 0; font-family: var(--title-sub); font-style: italic; font-weight: 500; font-size: 20px; letter-spacing: 0.5px; font-variant-numeric: lining-nums; }
+
+.pill {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 22px;
+  border: 0; border-radius: 999px; background: var(--paper); color: var(--ink);
+  font-family: var(--kr); font-size: 14px; font-weight: 700; text-decoration: none;
+  box-shadow: 0 4px 14px rgba(60, 40, 45, 0.10);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.pill:hover { box-shadow: 0 6px 20px rgba(60, 40, 45, 0.16); transform: translateY(-1px); }
+.pill svg { width: 18px; height: 18px; color: var(--rose); }
+.pill.dark { background: var(--ink); color: #fff; }
+.pill.dark svg { color: #fff; }
+
+/* Framed cover: photo as a cropped print on white, text below it */
+.cover.framed { height: auto; min-height: 0; display: flex; flex-direction: column; align-items: center; padding: 13vh 0 84px; background: transparent; overflow: visible; --zoom: 1; }
+.cover.framed::after { display: none; }
+.cover.framed .ph { position: relative; inset: auto; width: 66%; aspect-ratio: 1.15; overflow: hidden; background: #eee; }
+.cover.framed .ph > img { object-position: 50% 40%; transform: scale(var(--zoom)); transform-origin: 50% 35%; }
+.cover.framed .cover-title { position: static; width: calc(66% + 28px); margin-top: 22px; padding: 10px 14px; text-shadow: none; }
+.cover.framed .cover-title .t1 { text-align: left; margin-left: -12px; font-size: min(44px, 11.3vw); }
+.cover.framed .cover-title .t2 { text-align: right; margin-top: 4px; font-size: min(24px, 6.2vw); }
+.cover.framed .cover-title p { text-shadow: none; }
+.cover.framed .cover-info { position: static; width: 66%; margin-top: 48px; text-align: right; }
+.cover.framed .scroll-hint { background: rgba(26, 26, 26, 0.15); }
+/* Section frame */
+section.tint { background: var(--paper-tex), #f9f9f9; padding-block: 72px; }
+section { padding-block: 56px; text-align: center; }
+/* Spacing rule: white|white = 56px + line + 56px, white|gray = 72px each side, no line */
+.tint + section { padding-top: 72px; }
+section:has(+ .tint) { padding-bottom: 72px; }
+.divider { margin: 0 max(28px, env(safe-area-inset-left, 0px)); border: 0; border-top: 1px solid var(--line); }
+.cover + section, .join + section { padding-top: 96px; }
+.title { margin: 0 0 40px; }
+.title .en { display: block; font-family: var(--en); font-style: italic; font-weight: 500; font-size: 18px; letter-spacing: 0.02em; color: var(--muted); line-height: 1.3; }
+.title .kr { display: block; margin-top: 6px; font-family: var(--kr); font-size: 19px; font-weight: 400; letter-spacing: 0; color: var(--ink); line-height: 1.5; }
+.body-text { margin: 0; white-space: pre-line; }
+
+/* Invitation */
+.parents {
+  margin: 44px auto 0; display: grid; grid-template-columns: auto auto auto; justify-content: center;
+  align-items: baseline; gap: 10px 8px; font-size: 15px; color: var(--ink);
+}
+.parents p { display: contents; }
+.parents span { white-space: nowrap; }
+.parents span:first-child { text-align: right; }
+.parents .rel { color: var(--muted); font-size: 13px; }
+.parents b { font-weight: 700; }
+@media (max-width: 340px) { .parents { font-size: 14px; gap: 8px 6px; } .parents .rel { font-size: 12px; } }
+/* ticket frame (concave corners): parents, venue address */
+.parents, .venue-addr {
+  --notch: 16px;
+  padding: 34px 22px; background: #f2f2f2;
+  -webkit-mask:
+    radial-gradient(circle var(--notch) at top left, #0000 98%, #000) top left / 51% 51% no-repeat,
+    radial-gradient(circle var(--notch) at top right, #0000 98%, #000) top right / 51% 51% no-repeat,
+    radial-gradient(circle var(--notch) at bottom left, #0000 98%, #000) bottom left / 51% 51% no-repeat,
+    radial-gradient(circle var(--notch) at bottom right, #0000 98%, #000) bottom right / 51% 51% no-repeat;
+          mask:
+    radial-gradient(circle var(--notch) at top left, #0000 98%, #000) top left / 51% 51% no-repeat,
+    radial-gradient(circle var(--notch) at top right, #0000 98%, #000) top right / 51% 51% no-repeat,
+    radial-gradient(circle var(--notch) at bottom left, #0000 98%, #000) bottom left / 51% 51% no-repeat,
+    radial-gradient(circle var(--notch) at bottom right, #0000 98%, #000) bottom right / 51% 51% no-repeat;
+}
+.contact-row { margin-top: 36px; display: flex; justify-content: center; }
+
+/* Calendar */
+.cal-card { background: transparent; margin: 0 -4px; padding: 0 20px 0; border-radius: 4px; }
+.cal-date { margin: 0 0 30px; font-family: var(--kr); font-weight: 700; font-size: 17px; letter-spacing: 0; color: var(--ink); }
+.cal-date span { margin-left: 0.6em; }
+.cal { display: grid; grid-template-columns: repeat(7, 1fr); row-gap: 2px; padding-block: 18px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-family: var(--en); font-size: 15px; font-variant-numeric: lining-nums tabular-nums; }
+.cal .dow { font-size: 13px; color: var(--muted); padding-bottom: 10px; font-family: var(--kr); }
+.cal .dow.sun { color: var(--ink); }
+.cal .d { line-height: 2.35; color: var(--ink); }
+.cal .sun { color: var(--wine); }
+.cal .on span { display: inline-grid; place-items: center; width: 2.3em; height: 2.3em; border-radius: 50%; background: var(--rose); color: #fff; }
+.count { margin: 34px 0 0; display: flex; justify-content: center; align-items: flex-start; gap: 12px; font-family: var(--en); font-variant-numeric: lining-nums tabular-nums; }
+.count div { min-width: 46px; }
+.count b { display: block; font-size: 30px; line-height: 1.15; letter-spacing: 0; font-weight: 300; color: var(--text); }
+.count small { display: block; margin-top: 8px; font-size: 11px; letter-spacing: 0.1em; color: var(--muted); }
+.count i { font-style: normal; font-size: 16px; color: var(--muted); padding-top: 12px; }
+.dday { margin: 26px 0 0; font-size: 15px; color: var(--text); }
+.dday b { color: var(--ink); font-weight: 400; }
+.dday::before, .dday::after { display: block; font-family: var(--display); font-style: normal; font-size: 52px; line-height: 0.6; color: #c4c4c4; }
+.dday::before { content: "\201C"; margin-bottom: 0; }
+.dday::after { content: "\201D"; margin-top: 18px; }
+
+/* Join us block */
+.join { padding-block: 48px 0; text-align: left; }
+.join-grid { display: grid; grid-template-columns: 1fr auto; gap: 18px; align-items: end; font-family: var(--en); font-size: 14px; letter-spacing: 0.1em; font-variant-numeric: lining-nums tabular-nums; color: var(--wine); text-transform: uppercase; line-height: 1.5; }
+.join-grid .lines span { display: block; }
+.join-grid .big { font-family: var(--en); font-size: 64px; line-height: 0.9; letter-spacing: -0.02em; text-align: right; color: var(--wine); font-weight: 300; }
+.join-grid .meta { grid-column: 1 / -1; display: flex; justify-content: space-between; border-top: 1px solid rgba(0, 0, 0, 0.35); padding-top: 10px; }
+.join .ph { margin-top: 28px; aspect-ratio: 2491 / 1862; max-width: 100%; }
+
+/* Gallery */
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+.g-item { position: relative; aspect-ratio: 1; max-width: 100%; padding: 0; border: 0; overflow: hidden; background: #ddd5d7; cursor: zoom-in; }
+.g-item:nth-child(even) { background: #d5cdcf; }
+.g-item img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+.g-item:hover img { transform: scale(1.04); }
+.g-item .n { position: absolute; left: 8px; bottom: 4px; font-family: var(--en); font-size: 12px; color: #5e5759; }
+
+/* Photo book */
+.pbook { margin-top: 4px; }
+.pb-nav { display: flex; align-items: center; justify-content: center; gap: 14px; margin-bottom: 18px; }
+.pb-arrow { width: 32px; height: 32px; padding: 0; border: 0; background: none; font-size: 22px; line-height: 1; color: var(--muted); cursor: pointer; }
+.pb-arrow:disabled { opacity: 0.25; cursor: default; }
+.pb-dots { display: flex; gap: 6px; }
+.pb-dots button { width: 26px; height: 26px; padding: 0; border: 0; border-radius: 50%; background: none; font-family: var(--display); font-size: 15px; font-variant-numeric: lining-nums; color: var(--muted); cursor: pointer; }
+.pb-dots button[aria-current="true"] { background: #d9d9d9; color: var(--ink); }
+.pb-pages { position: relative; margin-inline: -8px; touch-action: pan-y; }
+.pb-page { position: relative; display: none; }
+.pb-page.on { display: block; }
+.pb-item { position: absolute; padding: 5px; border: 0; background: #fff; box-shadow: 0 8px 22px rgba(0, 0, 0, 0.10), 0 1px 3px rgba(0, 0, 0, 0.06); cursor: zoom-in; }
+.pb-item img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; background: #e8e8e8; }
+.pb-item { --r: 0deg; transform: rotate(var(--r)); opacity: 0; }
+.pb-item.up { animation: pbUp 1s cubic-bezier(0.16, 1, 0.3, 1) both; animation-delay: var(--d, 0ms); }
+@keyframes pbUp { from { opacity: 0; transform: translateY(48px) rotate(var(--r)); } to { opacity: 1; transform: translateY(0) rotate(var(--r)); } }
+@media (prefers-reduced-motion: reduce) { .pb-item { opacity: 1; } .pb-item.up { animation: none; } }
+
+/* Location */
+.venue-name { margin: 0; font-size: 16px; font-weight: 700; color: var(--ink); }
+.venue-addr { margin: 0; }
+.venue-tel { margin: 2px 0 0; font-family: var(--en); font-size: 15px; }
+.sketch { display: block; width: calc(100% + 56px); max-width: none; margin: 28px -28px 0; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.sketch img { display: block; width: 100%; height: auto; mix-blend-mode: multiply; }
+.sketch + .map[hidden] + .navs { margin-top: 0; }
+.map { height: 300px; margin: 28px -28px 0; background: var(--paper); }
+.map[hidden] + .navs { margin-top: 28px; }
+.navs { display: grid; grid-template-columns: repeat(3, 1fr); margin: 0 -28px; border-top: 1px solid var(--line); background: transparent; border-bottom: 1px solid var(--line); }
+.navs a { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 52px; font-family: var(--ui); font-size: 13px; color: var(--ink); text-decoration: none; }
+.navs a + a { border-left: 1px solid var(--line); }
+.navs a:hover { background: #f5f5f5; }
+.navs svg { width: 16px; height: 16px; color: var(--ink); fill: currentColor; }
+.ways { margin-top: 36px; text-align: left; display: grid; }
+.way { padding-block: 22px; border-top: 1px solid var(--line); }
+.way:last-child { padding-bottom: 22px; }
+/* The divider after Location doubles as the last line of the transit list */
+section[aria-labelledby="t-way"] { padding-bottom: 0; }
+.way:first-child { border-top: 0; padding-top: 0; }
+.way h3 { margin: 0 0 6px; font-size: 14px; font-weight: 700; color: var(--ink); }
+.way p { margin: 0; }
+.way .dim { color: var(--muted); font-size: 13px; }
+
+/* Guestbook */
+.gb-list { display: grid; gap: 10px; text-align: left; }
+.gb-item { background: var(--paper); padding: 20px 20px 16px; border-radius: 4px; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08), 0 1px 3px rgba(0, 0, 0, 0.04); }
+.gb-item p { margin: 0; color: var(--text); white-space: pre-line; overflow-wrap: anywhere; }
+.gb-meta { margin-top: 12px; display: flex; justify-content: space-between; font-family: var(--kr); font-size: 12px; color: var(--muted); }
+.gb-meta b { color: var(--ink); font-weight: 600; }
+.gb-tag { margin: 0 0 14px; font-family: var(--kr); font-size: 12px; color: var(--muted); }
+.gb-actions { margin-top: 24px; display: flex; justify-content: center; gap: 8px; }
+.ghost { min-height: 42px; padding: 0 20px; border: 1px solid var(--ink); border-radius: 999px; background: transparent; font-family: var(--kr); font-size: 13px; color: var(--ink); }
+.ghost:hover { background: var(--ink); color: #fff; }
+.ghost.fill { background: var(--ink); color: #fff; }
+
+/* Rsvp */
+.rsvp-card { background: var(--paper); padding: 36px 24px; border-radius: 4px; }
+.rsvp-card .body-text { margin-bottom: 26px; }
+
+/* Accounts */
+.acc-note { margin: 0 0 32px; }
+.acc-tabs { display: grid; grid-template-columns: 1fr 1fr; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
+.acc-tabs button { position: relative; min-height: 48px; border: 0; background: none; font-family: var(--kr); font-size: 15px; color: var(--muted); cursor: pointer; transition: color 0.25s ease; }
+.acc-tabs button::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--ink); transform: scaleX(0); transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
+.acc-tabs button[aria-selected="true"] { color: var(--ink); font-weight: 700; }
+.acc-tabs button[aria-selected="true"]::after { transform: scaleX(1); }
+.acc-tabs button:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+.acc-panel { text-align: left; background: transparent; }
+.acc-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 18px 2px; }
+.acc-row:last-child { border-bottom: 1px solid var(--line); }
+.acc-row + .acc-row { border-top: 1px solid var(--line); }
+.acc-info { min-width: 0; }
+.acc-head { display: flex; align-items: baseline; gap: 6px; }
+.acc-head span { font-family: var(--kr); font-size: 12px; color: var(--muted); }
+.acc-head b { color: var(--ink); font-size: 15px; }
+.acc-num { margin-top: 4px; font-family: var(--kr); font-size: 14px; color: var(--text); font-variant-numeric: lining-nums tabular-nums; user-select: all; word-break: keep-all; }
+.acc-btns { display: flex; gap: 6px; flex: none; }
+.copy, .kpay { min-height: 32px; padding: 0 10px; border-radius: 6px; font-family: var(--kr); font-size: 12px; text-decoration: none; display: inline-flex; align-items: center; }
+.copy { border: 1px solid var(--ink); background: var(--paper); color: var(--ink); cursor: pointer; }
+.copy:active { background: var(--ink); color: #fff; }
+.acc-panel .copy { width: 40px; height: 40px; min-height: 40px; padding: 0; justify-content: center; border: 1px solid #d6d6d6; border-radius: 50%; font-size: 0; }
+.acc-panel .copy::before { content: ""; width: 16px; height: 16px; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='9' y='9' width='11' height='11' rx='2'/%3E%3Cpath d='M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='9' y='9' width='11' height='11' rx='2'/%3E%3Cpath d='M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1'/%3E%3C/svg%3E") center / contain no-repeat; }
+.acc-panel .copy:active { background: var(--ink); color: #fff; border-color: var(--ink); }
+.kpay { border: 0; background: #ffeb00; color: #191600; font-weight: 600; }
+
+/* Ending */
+.ending { margin-top: 16px; padding-block: 0 72px; }
+.ending .ph { aspect-ratio: 4 / 5; max-width: 100%; }
+.ending-title { margin: 36px 0 0; padding: 6px 24px; font-family: var(--display); font-size: 54px; letter-spacing: 0.5px; line-height: 1; color: var(--rose); }
+.quote { margin: 20px 0 0; font-size: 15px; line-height: 2.1; color: var(--text); }
+.quote cite { display: block; margin-top: 14px; font-style: normal; font-size: 13px; color: var(--muted); }
+
+footer { padding-block: 32px calc(36px + env(safe-area-inset-bottom, 0px)); background: transparent; text-align: center; display: grid; gap: 10px; justify-items: center; }
+footer .row { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+footer .credit { margin: 14px 0 0; font-family: var(--en); font-size: 11px; letter-spacing: 0.02em; color: var(--muted); }
+footer .credit a { color: inherit; white-space: nowrap; }
+
+/* Dialogs: bottom sheets in the invitation's own ground, type and title */
+.modal {
+  width: 100%; max-width: 430px; max-height: 88vh; margin: auto auto 0; padding: 0; border: 0;
+  border-radius: 22px 22px 0 0; background: var(--ground); color: var(--text);
+  box-shadow: 0 -12px 40px rgba(30, 20, 24, 0.18);
+  overscroll-behavior: contain;
+}
+.modal:focus { outline: none; }
+.modal[open] { animation: sheetUp 0.5s cubic-bezier(0.16, 1, 0.3, 1); }
+@keyframes sheetUp { from { transform: translateY(40px); opacity: 0.4; } to { transform: none; opacity: 1; } }
+.modal::backdrop { background: rgba(32, 24, 27, 0.45); backdrop-filter: blur(2px); -webkit-backdrop-filter: blur(2px); }
+.modal-head { position: sticky; top: 0; z-index: 1; padding: 14px 20px 4px; background: var(--ground); text-align: center; }
+.modal-head::before { content: ""; display: block; width: 40px; height: 4px; margin: 0 auto 22px; border-radius: 2px; background: #d6cdd0; }
+.modal-head .title { margin: 0; }
+.modal-head .title .en { font-size: 16px; }
+.modal-head .title .kr { font-size: 17px; }
+.x { position: absolute; top: 12px; right: 10px; width: 44px; height: 44px; display: grid; place-items: center; border: 0; background: none; border-radius: 50%; color: var(--muted); }
+.x:hover { background: rgba(255, 255, 255, 0.6); }
+.x svg { width: 20px; height: 20px; }
+.modal-body { padding: 26px 24px calc(28px + env(safe-area-inset-bottom, 0px)); }
+.modal-lead { margin: -8px 0 26px; text-align: center; font-size: 14px; color: var(--text); }
+.contact-group + .contact-group { margin-top: 24px; }
+.contact-group h3 { margin: 0 0 10px; text-align: center; font-family: var(--en); font-size: 13px; letter-spacing: 0.12em; color: var(--rose); font-weight: 400; }
+.contact { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 10px; padding: 12px 16px; background: var(--paper); border-radius: 4px; }
+.contact + .contact { margin-top: 6px; }
+.contact .who { font-size: 14px; color: var(--ink); }
+.contact .who small { color: var(--muted); font-size: 12px; margin-right: 6px; font-family: var(--kr); }
+.contact .num { font-family: var(--kr); font-size: 12px; color: var(--muted); display: block; user-select: all; }
+.contact .acts { display: flex; gap: 6px; }
+.round { width: 36px; height: 36px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; color: var(--rose); text-decoration: none; background: var(--paper); }
+.round svg { width: 16px; height: 16px; }
+
+form { display: grid; gap: 22px; text-align: left; }
+fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.label { display: block; margin-bottom: 10px; padding: 0; font-family: var(--kr); font-size: 14px; font-weight: 700; color: var(--ink); }
+.seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 6px; }
+.seg input { position: absolute; opacity: 0; pointer-events: none; }
+.seg label { min-height: 48px; display: grid; place-items: center; border: 1px solid transparent; border-radius: 4px; background: var(--paper); cursor: pointer; font-family: var(--kr); font-size: 14px; color: var(--text); transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease; }
+.seg input:checked + label { background: var(--paper); border-color: var(--rose); color: var(--rose); font-weight: 700; box-shadow: inset 0 0 0 1px var(--rose); }
+.seg input:focus-visible + label { outline: 2px solid var(--rose); outline-offset: 2px; }
+.field { width: 100%; min-height: 48px; padding: 12px 14px; border: 1px solid transparent; border-radius: 4px; background: var(--paper); font-family: var(--kr); font-size: 15px; color: var(--ink); }
+textarea.field { min-height: 120px; resize: vertical; line-height: 1.6; }
+.field::placeholder { color: #6f6869; }
+.field:focus { outline: 2px solid var(--rose); outline-offset: -1px; border-color: var(--rose); }
+.stepper { display: inline-grid; grid-template-columns: 48px 64px 48px; align-items: center; border-radius: 4px; background: var(--paper); }
+.stepper button { height: 42px; border: 0; background: none; font-size: 18px; color: var(--ink); }
+.stepper button:disabled { color: var(--line); cursor: not-allowed; }
+.stepper output { text-align: center; font-family: var(--kr); font-size: 15px; color: var(--ink); font-variant-numeric: lining-nums tabular-nums; }
+.submit { min-height: 54px; margin-top: 4px; border: 0; border-radius: 999px; background: var(--ink); color: #fff; font-family: var(--kr); font-size: 15px; font-weight: 700; box-shadow: 0 6px 18px rgba(26, 26, 26, 0.18); }
+.submit:disabled { opacity: 0.45; cursor: progress; }
+.msg { margin: -8px 0 0; min-height: 1.5em; text-align: center; font-family: var(--kr); font-size: 13px; color: var(--text); }
+.msg.err { color: #b3261e; }
+
+.viewer { width: 100%; max-width: 100%; height: 100%; max-height: 100%; margin: 0; padding: 0; border: 0; background: #0d0c0c; color: #f2f0f0; }
+.viewer::backdrop { background: #0d0c0c; }
+.viewer[open] { display: grid; grid-template-rows: auto 1fr auto; }
+.v-bar { display: flex; justify-content: space-between; align-items: center; padding: calc(12px + env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) 12px max(16px, env(safe-area-inset-left, 0px)); font-family: var(--en); font-size: 14px; }
+.v-btn { width: 44px; height: 44px; display: grid; place-items: center; border: 0; background: none; color: inherit; border-radius: 50%; }
+.v-btn:hover { background: rgba(255, 255, 255, 0.08); }
+.v-btn svg { width: 22px; height: 22px; }
+.v-stage { display: grid; place-items: center; min-height: 0; touch-action: pan-y; }
+.v-stage img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.v-ph { width: min(80vw, 380px); aspect-ratio: 4 / 5; background: #2a2627; display: grid; place-items: center; font-family: var(--kr); font-size: 13px; color: #bcb5b6; }
+.v-nav { display: flex; justify-content: center; gap: 24px; padding: 12px 16px calc(20px + env(safe-area-inset-bottom, 0px)); }
+.viewer :focus-visible { outline-color: #f2f0f0; }
+
+.toast { position: fixed; left: 50%; bottom: calc(28px + env(safe-area-inset-bottom, 0px)); transform: translate(-50%, 10px); opacity: 0; background: rgba(26, 26, 26, 0.92); color: #fff; padding: 10px 18px; border-radius: 999px; font-family: var(--kr); font-size: 13px; transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); pointer-events: none; z-index: 30; max-width: calc(100% - 32px); }
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+/* Floating RSVP */
+.fab {
+  position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom, 0px)); z-index: 20;
+  display: inline-flex; align-items: center; gap: 8px; min-height: 50px; padding: 0 24px;
+  border: 0; border-radius: 999px; background: var(--ink); color: #fff;
+  font-family: var(--kr); font-size: 14px; font-weight: 700; white-space: nowrap;
+  box-shadow: 0 10px 28px rgba(26, 18, 21, 0.28);
+  transform: translate(-50%, 24px); opacity: 0; pointer-events: none;
+  transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1), transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.fab.show { transform: translate(-50%, 0); opacity: 1; pointer-events: auto; }
+.fab svg { width: 18px; height: 18px; }
+
+/* Interactions */
+.scroll-hint { position: absolute; left: 50%; bottom: 0; z-index: 1; width: 1px; height: 36px; background: rgba(255, 255, 255, 0.25); overflow: hidden; transform: translateX(-50%); }
+.scroll-hint::after { content: ""; position: absolute; left: 0; top: 0; width: 1px; height: 100%; background: #fff; animation: barDown 1.8s cubic-bezier(0.65, 0, 0.35, 1) infinite; }
+@keyframes barDown { 0% { transform: translateY(-100%); } 60%, 100% { transform: translateY(100%); } }
+.cover-info { bottom: 64px; }
+.reveal-on .rv { opacity: 0; transform: translateY(28px); transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1), transform 0.9s cubic-bezier(0.16, 1, 0.3, 1); }
+.reveal-on .rv.in { opacity: 1; transform: none; }
+.parallax > img { height: 120%; top: -10%; will-change: transform; }
+
+.gb-track { display: grid; grid-auto-flow: column; grid-auto-columns: 82%; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; margin: -10px -28px -14px; padding: 10px 28px 20px; scroll-padding: 0 28px; scrollbar-width: none; text-align: left; }
+.gb-track::-webkit-scrollbar { display: none; }
+.gb-track .gb-item { scroll-snap-align: start; display: flex; flex-direction: column; justify-content: space-between; min-height: 150px; }
+.gb-dots { display: flex; justify-content: center; gap: 6px; margin-top: 16px; }
+.gb-dots span { width: 6px; height: 6px; border-radius: 50%; background: var(--line); transition: background-color 0.3s ease, width 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
+.gb-dots span.on { width: 18px; border-radius: 3px; background: var(--rose); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal-on .rv { opacity: 1; transform: none; }
+  .scroll-hint { display: none; }
+}
+
+/* ===== Editorial pass: titles in serif (명조), body in sans (고딕) ===== */
+:root { --display: "Marcellus", "Times New Roman", serif; --sans: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", sans-serif; }
+body { font-family: var(--sans); letter-spacing: -0.01em; }
+/* Cover: big didone title, small sans caps, photo, sans date */
+.cover.editorial { padding: 15vh 0 64px; }
+.cover.editorial .cover-title { order: 0; width: 100%; margin: 0; padding: 10px 20px; text-align: center; animation: none; }
+.cover.editorial .cover-title .t1 .amp { display: block; margin: 6px 0 8px; font-style: normal; font-weight: 400; font-size: 0.55em; text-transform: none; line-height: 1; }
+.cover.editorial .cover-title .t1 { margin: 0; font-family: var(--display); font-weight: 400; font-size: min(50px, 12.8vw); line-height: 0.95; letter-spacing: 0; text-transform: uppercase; text-align: center; white-space: normal; }
+.cover.editorial .cover-title .t2 { margin-top: 18px; font-family: var(--display); font-style: italic; font-weight: 500; font-size: 21px; line-height: 1.35; letter-spacing: 0.01em; text-transform: none; text-align: center; white-space: normal; }
+.cover.editorial .ph { order: 1; width: 58%; aspect-ratio: 0.8; margin-top: 34px; }
+.cover.editorial .ph > img { object-position: 50% 45%; }
+.cover.editorial .cover-info { order: 2; width: auto; margin-top: 18px; text-align: center; }
+.cover.editorial .cover-info .when { font-family: var(--display); font-style: italic; font-weight: 500; font-size: 18px; letter-spacing: 0.02em; font-variant-numeric: lining-nums; }
+/* Section titles: sans eyebrow + serif title */
+.title .en { font-family: var(--display); font-style: italic; font-weight: 500; font-size: 19px; letter-spacing: 0.01em; text-transform: none; color: var(--muted); }
+.title .kr { margin-top: 4px; font-family: var(--kr); font-size: 21px; color: var(--ink); }
+/* Body copy and data in sans */
+.body-text, .way, .acc-head, .acc-num, .acc-tabs button, .quote, .contact, .gb-meta, .gb-tag { font-family: var(--sans); }
+.cal, .count, .cal .dow { font-family: var(--sans); }
+.count b { font-family: var(--display); font-weight: 400; font-variant-numeric: lining-nums; }
+.count small { font-family: var(--sans); font-weight: 500; letter-spacing: 0.12em; }
+.cal-date { font-family: var(--kr); font-weight: 700; font-size: 19px; }
+.cal-date span { font-weight: 400; }
+.venue-addr { padding: 26px 20px; font-family: var(--kr); font-weight: 700; font-size: 17px; line-height: 1.7; }
+.venue-hall { display: block; }
+.cover.editorial .cover-info .hall { margin: 0; line-height: 1.4; font-family: var(--display); font-style: italic; font-weight: 500; font-size: 16px; letter-spacing: 0.02em; font-variant-numeric: lining-nums; color: #2b2326; }
+.cover.editorial .cover-info .when { line-height: 1.4; }
+footer .credit { font-family: var(--sans); }
+.ending-title { font-family: var(--display); font-weight: 400; font-size: min(48px, 12.3vw); line-height: 0.95; letter-spacing: 0; text-transform: uppercase; padding: 6px 20px; }
+
+/* ===== Wedding day on black ===== */
+section.tint { background: #3a3a3a; color: #fff; }
+section.tint .title .en { color: rgba(255, 255, 255, 0.6); }
+section.tint .title .kr, section.tint .cal-date { color: #fff; }
+section.tint .cal { border-color: rgba(255, 255, 255, 0.18); }
+section.tint .cal .d, section.tint .cal .sun, section.tint .cal .dow.sun { color: #fff; }
+section.tint .cal .dow { color: rgba(255, 255, 255, 0.5); }
+section.tint .cal .on span { background: #fff; color: #3a3a3a; }
+section.tint .count { display: none; }
+section.tint .dday { margin-top: 36px; font-family: var(--display); font-weight: 400; font-size: 46px; font-variant-numeric: lining-nums; line-height: 1; letter-spacing: 0.01em; color: #fff; }
+section.tint .dday::before, section.tint .dday::after { content: none; }
+/* Sub English: typewriter (Courier Prime) */
+:root { --mono: "Courier Prime", "Courier New", monospace; }
+.cover.editorial .cover-title .t2 { margin-top: 22px; font-family: var(--mono); font-style: normal; font-weight: 400; font-size: 12.5px; letter-spacing: 0.1em; text-transform: uppercase; }
+.cover.editorial .cover-info .when { font-family: var(--mono); font-style: normal; font-weight: 400; font-size: 14px; letter-spacing: 0.02em; }
+.cover.editorial .cover-info .hall { margin-top: 2px; font-family: var(--mono); font-style: normal; font-weight: 400; font-size: 12.5px; letter-spacing: 0.04em; }
+.title .en { font-family: var(--mono); font-style: normal; font-weight: 400; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; }
+/* Polish */
+.title .en { color: #555; }
+section.tint .title .en { color: rgba(255, 255, 255, 0.72); }
+section.tint .dday { font-family: var(--kr); font-weight: 400; font-size: 40px; letter-spacing: 0.02em; }
+.pb-dots button { font-family: var(--mono); font-size: 13px; }
+.parents { font-family: var(--kr); font-size: 15.5px; }
+.parents b { font-weight: 700; }
+.parents .rel { font-family: var(--kr); font-size: 13px; }
+.quote cite { font-family: var(--kr); font-size: 15px; letter-spacing: 0.08em; color: var(--ink); margin-top: 20px; }
+.ending { padding-bottom: 36px; }
+.way h3 { display: flex; align-items: center; gap: 6px; }
+.way-ic { width: 18px; height: 18px; flex: none; color: var(--ink); }
+.way p { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.line { display: inline-flex; align-items: center; justify-content: center; min-width: 18px; height: 18px; padding: 0 6px; border-radius: 9px; font-size: 11px; font-weight: 700; line-height: 1; color: #fff; }
+.line.l3 { padding: 0; background: #ef7c1c; }
+.line.lsb { background: #d4003b; margin-right: 4px; }
+.acc-intro { margin: -8px 0 28px; font-size: 14px; line-height: 1.8; color: var(--muted); }
+/* Nav buttons: separate tappable buttons */
+.navs, .sketch + .map[hidden] + .navs, .map[hidden] + .navs { margin: 24px 0 0; border: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.navs a { min-height: 48px; border: 0; border-radius: 10px; background: #f2f2f2; box-shadow: none; font-size: 13px; font-weight: 500; transition: background 0.2s, transform 0.1s; }
+.navs a + a { border-left: 0; }
+.navs a:hover { background: #ebebeb; }
+.navs a:active { transform: scale(0.97); background: #e4e4e4; }
+.navs + .ways { margin-top: 32px; }
+/* parents & address: no frame, emphasized top/bottom rules */
+.parents, .venue-addr { -webkit-mask: none; mask: none; border: 0; background: none; }
+.parents { margin-top: 48px; padding: 0; }
+.venue-addr { padding: 0; }
+/* Key info: one size (parents, date, address) */
+.parents, .cal-date, .venue-addr { font-size: 16px; }
+.cal-date { margin-bottom: 26px; }
+section.tint .dday { font-size: 32px; }
+/* Ending quote = invitation body text */
+.quote { font-size: 14px; line-height: 1.9; }
+/* Account: dark block like Wedding Day */
+section[aria-labelledby="t-way"].before-tint { padding-bottom: 72px; }
+section[aria-labelledby="t-way"].before-tint .way:last-child { padding-bottom: 0; }
+.tint + .ending { margin-top: 0; padding-top: 56px; }
+section.tint.soft { background: var(--paper-tex), #efefef; color: var(--text); }
+section.tint.soft .title .en { color: #555; }
+section.tint.soft .title .kr { color: var(--ink); }
+section.tint.soft .acc-tabs { border-bottom-color: #d4d4d4; }
+section.tint.soft .acc-row + .acc-row, section.tint.soft .acc-row:last-child { border-color: #d9d9d9; }
+section.tint.soft .acc-panel .copy { background: #fff; border-color: #fff; }
+section.tint.soft .acc-panel .copy:active { background: var(--ink); border-color: var(--ink); color: #fff; }
+/* Ending mirrors the cover: title, small photo, words */
+.ending { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.ending .ending-title { margin-top: 0; }
+.ending .ph { width: 58%; aspect-ratio: 0.8; margin-top: 34px; overflow: hidden; }
+.ending .ph > img { object-position: 50% 50%; }
+.ending > .wrap { width: 100%; box-sizing: border-box; }
+.tint + .ending { padding-top: 72px; }
+/* Cover intro: names rise, mono lines type, photo unveils */
+.cover.intro .t1, .cover.intro .scroll-hint { opacity: 0; }
+.cover.intro .t1.show { animation: introUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) both; }
+@keyframes introUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+.cover.intro .ph { opacity: 0; }
+.cover.intro .ph.show { opacity: 1; transition: opacity 1.6s ease; }
+.cover.intro .scroll-hint.show { opacity: 1; transition: opacity 0.8s ease; }
+.tw-off { visibility: hidden; }
+.tw-caret { display: inline-block; width: 0; height: 1em; margin-right: -1px; border-right: 1px solid currentColor; vertical-align: -0.12em; animation: twBlink 0.9s steps(1) infinite; }
+@keyframes twBlink { 50% { opacity: 0; } }
+/* Cover fits one screen (incl. in-app browsers like KakaoTalk): content centered, hint pinned to bottom */
+.cover.editorial { height: var(--cover-h, 100svh); min-height: 480px; max-height: 920px; padding: 8px 0 clamp(56px, 12svh, 110px); justify-content: center; box-sizing: border-box; overflow: hidden; }
+.cover.editorial .ph { width: min(62%, max(150px, calc((var(--cover-h, 100svh) - 370px) * 0.8))); margin-top: clamp(20px, 4svh, 34px); }
+.cover.editorial .cover-title .t1 { font-size: min(40px, 10.4vw); }
+.cover.editorial .scroll-hint { bottom: 12px; }
+/* Vertical line between sections (echoes the cover scroll hint) */
+.vline { display: block; width: 1px; height: 48px; margin: 0 auto; background: #c8c8c8; }
+/* Map blends with its own paper texture, so the fade-in looks the same from start to end */
+.sketch { isolation: isolate; background: var(--paper-tex), var(--ground); }
+/* Location grouping: [address · map · buttons] tight, then [transit] as a quiet two-column list */
+.sketch { margin-top: 20px; }
+.navs, .sketch + .map[hidden] + .navs, .map[hidden] + .navs { margin-top: 6px; }
+.navs + .ways { margin-top: 44px; }
+.ways { gap: 16px; }
+.way, .way:first-child, .way:last-child { display: grid; grid-template-columns: 76px 1fr; align-items: center; padding: 0; border-top: 0; }
+.way h3 { margin: 0; font-size: 14px; }
+.way p { font-size: 14px; }
+section[aria-labelledby="t-way"].before-tint .way:last-child { padding-bottom: 0; }
+.line, .line.l3, .line.lsb { background: none; color: var(--ink); border: 1px solid var(--ink); height: 18px; font-weight: 600; }
+.line.l3 { min-width: 18px; }
+/* Nav buttons: text only */
+.navs svg { display: none; }
+.navs a { font-size: 13.5px; }
+/* Nav buttons square; map drawing (x 112–1885 of 2000) aligned to the content edges like buttons & transit list */
+.navs a { border-radius: 0; }
+.sketch { width: calc(100% * 2000 / 1773); max-width: none; margin-left: calc(-100% * 112 / 1773); margin-right: 0; }
+/* Nav buttons share the Account block gray */
+.navs a { background: #efefef; }
+.navs a:hover { background: #e8e8e8; }
+.navs a:active { background: #e2e2e2; }
+
+/* Calendar tighten + mono numerals, no bold in date */
+.cal-card { padding: 0 72px; }
+.cal { font-family: var(--mono); font-size: 14px; padding-block: 14px; }
+.cal .d { line-height: 1.9; }
+.cal .on span { width: 1.95em; height: 1.95em; }
+.cal-date, .cal-date span { font-weight: 400; }
+section.tint .dday { margin-top: 26px; font-family: var(--mono); font-size: 16px; letter-spacing: .04em; }
+
+/* Month label on top, date line moved under the calendar */
+.cal-month { margin: 0 0 18px; font-family: var(--mono); font-size: 15px; letter-spacing: .24em; text-transform: uppercase; color: #fff; }
+.cal-card .cal-date { margin: 30px 0 0; }
+section.tint .cal-card .dday { margin-top: 8px; }
+
+.venue-addr { font-size: 15px; font-weight: 400; }
+
+/* Narrower column for Location + Account, matched to map image width */
+section[aria-labelledby="t-way"] > :not(.title), #sec-acc > :not(.title) { width: 100%; max-width: 310px; margin-left: auto; margin-right: auto; }
+section[aria-labelledby="t-way"] .sketch { width: 100%; margin-left: auto; margin-right: auto; }
+section[aria-labelledby="t-way"] .sketch + .map[hidden] + .navs { margin-left: auto; margin-right: auto; }
+
+#sec-acc > :not(.title), section[aria-labelledby="t-way"] > :not(.title) { max-width: 280px; }
+
+/* Square crop: cover + ending */
+.cover.editorial .ph { aspect-ratio: 1; width: min(62%, max(150px, calc(var(--cover-h, 100svh) - 370px))); }
+.cover.editorial .ph > img { object-position: 50% 50%; }
+.ending .ph { aspect-ratio: 1; }
+.ending .ph > img { object-position: 50% 22%; }
+
+/* Section vline animates like the cover scroll hint */
+.vline { position: relative; overflow: hidden; background: rgba(26, 26, 26, 0.15); }
+.vline::after { content: ""; position: absolute; left: 0; top: 0; width: 1px; height: 100%; background: var(--ink); animation: barDown 1.8s cubic-bezier(0.65, 0, 0.35, 1) infinite; }
+@media (prefers-reduced-motion: reduce) { .vline::after { animation: none; transform: none; } }
+
+.parents .rel, .parents span:last-child { text-align: left; }
+
+/* Album: plain 3x3 grid, paging kept */
+.pb-pages { margin-inline: 0; }
+.pb-page.on { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+.pb-item { position: relative; padding: 0; background: #e8e8e8; box-shadow: none; aspect-ratio: 1; transform: none; overflow: hidden; }
+@keyframes pbUp { from { opacity: 0; transform: translateY(32px); } to { opacity: 1; transform: none; } }
+/* No zoom / no save in photo viewer + album */
+.viewer, .v-stage { touch-action: none; }
+.viewer img, .pbook img { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; -webkit-user-drag: none; }
+
+/* Viewer slider */
+.v-stage { display: block; position: relative; overflow: hidden; }
+.v-track { display: flex; width: 100%; height: 100%; transition: transform 0.45s cubic-bezier(0.22, 0.61, 0.36, 1); will-change: transform; }
+.v-slide { flex: 0 0 100%; min-width: 0; height: 100%; display: grid; place-items: center; }
+.v-slide img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.v-btn:disabled { opacity: 0.25; }
+
+/* Viewer fits a mobile-width column on PC; images never overflow */
+.v-bar, .v-stage, .v-nav { width: 100%; max-width: 430px; margin-inline: auto; box-sizing: border-box; }
+.v-stage { position: relative; }
+.v-track { position: absolute; inset: 0; height: auto; }
+.v-slide { display: flex; align-items: center; justify-content: center; }
+.v-slide img { max-width: 100%; max-height: 100%; width: auto; height: auto; }
+
+/* Viewer buttons: no round frame */
+.v-btn, .v-btn:hover, .v-btn:active { background: none; border-radius: 0; box-shadow: none; }
+.v-btn:focus:not(:focus-visible) { outline: none; }
+
+/* Body copy in serif (matches paper invitation); UI stays sans */
+.body-text, .way, .way h3, .quote { font-family: var(--kr); }
+.body-text, .quote { color: #3a3a3a; }
+
+.v-btn, .v-btn:focus, .v-btn:focus-visible, .viewer:focus { outline: none !important; }
+
+.v-bar { padding-right: max(5px, env(safe-area-inset-right, 0px)); }
+
+/* Ampersand */
+.cover.editorial .cover-title .t1 .amp { font-family: "Lora", serif; font-style: italic; }
+/* Letter in an envelope: frame + pocket open up as you scroll; the pocket stays at the bottom */
+.lt { display: none; }
+html.lt-on .lt { display: block; }
+html.lt-on .page { padding-bottom: var(--lt-min, 56px); }
+.lt-frame, .lt-pocket { position: fixed; left: 50%; width: min(100%, 430px); transform: translateX(-50%); pointer-events: none; }
+.lt-frame { top: 0; bottom: 0; z-index: 14; box-sizing: border-box; border: 0 solid var(--env-c, #ececec); border-width: calc(var(--lt-k, 1) * 34px) calc(var(--lt-k, 1) * 16px) 0; }
+.lt-top { position: absolute; left: 0; right: 0; top: calc(var(--lt-k, 1) * -34px); height: 34px; display: grid; place-items: center; font-family: "Lora", serif; font-style: italic; font-size: 14px; color: #9a9a9a; opacity: var(--lt-k, 1); }
+.lt-pocket { bottom: 0; z-index: 15; height: var(--lt-h, 26svh); filter: drop-shadow(0 -2px 5px rgba(0, 0, 0, 0.07)); }
+.lt-pocket svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.lt-pocket polygon { fill: var(--env-c, #ececec); }
+.lt-seal { position: absolute; left: 50%; top: 62%; width: var(--lt-s, 62px); height: var(--lt-s, 62px); transform: translate(-50%, -62%); border-radius: 50%; background: var(--env-c, #ececec); display: grid; place-items: center; }
+.lt-seal span { display: grid; place-items: center; width: calc(100% - 12px); height: calc(100% - 12px); border-radius: 50%; border: 1px solid rgba(26, 26, 26, 0.10); font-family: "Lora", serif; font-style: italic; font-size: calc(var(--lt-s, 62px) * 0.22); color: #8e8e8e; }
+:root { --env-c: #ececec; }
+
+/* Pocket: two soft curves meeting at a point (drawn in px by JS) */
+.lt-pocket svg { overflow: visible; }
+.lt-pocket path { fill: var(--env-c, #ececec); }
+.lt-seal { top: var(--lt-d, 44px); transform: translate(-50%, -50%); }
+/* Cover photo: matted frame, outer edge = date line width */
+.cover.editorial .ph { width: 200px; box-shadow: none; margin-top: clamp(20px, 4svh, 34px); margin-bottom: 0; }
+
+/* Pocket edge: hairline instead of shadow, no seal */
+.lt-pocket { filter: none; }
+.lt-pocket .lt-edge { display: none; }
+
+.lt-msg { position: absolute; left: 0; right: 0; top: calc(46px + (100% - 46px) / 2); margin: 0; transform: translateY(-50%); text-align: center; font-family: "Lora", serif; font-style: italic; font-size: 14px; letter-spacing: .01em; color: #9a9a9a; opacity: var(--lt-k, 1); }
+
+/* Pocket: soft top-lit paper + blind-embossed inner border */
+.lt-pocket > svg > path:first-of-type { fill: url(#ltg); }
+.lt-emb path { fill: none; stroke-width: 1; }
+.lt-emb .hi { stroke: rgba(255, 255, 255, 0.95); }
+.lt-emb .lo { stroke: rgba(0, 0, 0, 0.07); }
+.cover.editorial .cover-info { margin-top: clamp(20px, 4svh, 34px); }
+section[aria-labelledby="t-way"] .way p { justify-content: flex-end; text-align: right; }
+
+/* Calendar: wedding day circled by pen instead of a filled dot */
+section.tint .cal .on span { position: relative; overflow: visible; background: none; color: #fff; }
+.pen-ring { position: absolute; left: 50%; top: 50%; width: 2.9em; height: 2.4em; transform: translate(-52%, -50%) rotate(-6deg); overflow: visible; pointer-events: none; }
+.pen-ring path { fill: none; stroke: #fff; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+.drawn .pen-ring path { transition: stroke-dashoffset 0.9s cubic-bezier(0.45, 0, 0.25, 1) 0.2s; stroke-dashoffset: 0; }
+@media (prefers-reduced-motion: reduce) { .pen-ring path { stroke-dashoffset: 0; transition: none; } }
+
+
+/* Calendar rules: trim to the 일–토 glyph edges */
+.cal { border-top: 0; border-bottom: 0; background: linear-gradient(rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.18)) 50% 0 / calc(100% * 6 / 7 + 0.79em) 1px no-repeat, linear-gradient(rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.18)) 50% 100% / calc(100% * 6 / 7 + 0.79em) 1px no-repeat; }
+/* Ending photo: same matted frame as the cover */
+.ending .ph { width: 200px; box-shadow: none; margin-top: 0; }
+.ending > .wrap { margin-top: 44px; }
+.ending-title { font-size: min(40px, 10.4vw); }
+
+/* Cover names sized to the photo frame width (200px); more air at the top for in-app browsers */
+.cover.editorial .cover-title .t1 { font-size: 34.2px; }
+.ending-title { font-size: 34.2px; }
+/* Center the cover between the top band (34px) and the envelope pocket (19% of the screen) */
+html.lt-on .cover.editorial { padding-top: 34px; padding-bottom: calc(var(--cover-h, 100svh) * 0.19); }
+/* Short screens (in-app browsers): shrink the photo so the date never slips under the pocket */
+html.lt-on .cover.editorial .ph { width: max(120px, min(184px, calc(var(--cover-h, 100svh) * 0.81 - 319px))); }
+
+/* 9:16 portrait tiles for the gallery and the two invitation photos */
+.pb-item { aspect-ratio: 3 / 4; }
+.pb-page.on { gap: 0; }
+.pb-item img { width: 100%; height: 100%; object-fit: cover; }
+.ending .ph { margin-top: 0; }
+/* Vertical line above the ending photo (same as between sections) */
+.ending > .vline { flex: none; margin: 0 auto 56px; }
+/* Information: a horizontal rule separates it from Location; the info block sits before the Account band */
+section[aria-labelledby="t-way"] { padding-bottom: 56px; }
+#sec-info.before-tint { padding-bottom: 72px; }
+.info-em { color: var(--ink); font-weight: 700; }
+.info-ask { margin-top: 28px; color: var(--ink); font-weight: 700; }
+/* Gallery: '+N More' over the 9th tile when there are more photos */
+.pb-more { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(0, 0, 0, 0.35); color: #fff; font-family: var(--mono); font-size: 14px; letter-spacing: 0.02em; pointer-events: none; }
+</style>
+</head>
+<body>
+<main class="page">
+
+  <header class="cover light framed editorial">
+    <div class="cover-title"><p class="t1">Jae Hyeong<span class="amp">&amp;</span>Ye Sol</p><p class="t2">We're getting married</p></div>
+    <div class="ph"><span class="ph-label">메인 사진 자리 · photos/cover.jpg</span><img src="../photos/cover.jpg?v=3" alt="재형과 예솔" onerror="this.remove()"></div>
+    <div class="cover-info">
+      <h1 class="sr-only">재형 &amp; 예솔</h1>
+      <p class="when">2027.3.6.SAT · 12:00 PM</p>
+      <p class="hall">EL TOWER 6F · GRACE HALL</p>
+    </div>
+    <span class="scroll-hint" aria-hidden="true"></span>
+  </header>
+
+
+  <section class="wrap" aria-labelledby="t-invite">
+    <h2 class="title" id="t-invite"><span class="en">Invitation</span><span class="kr">저희, 결혼합니다</span></h2>
+    <p class="body-text">서로의 곁이 가장 편안한 두 사람이
+이제 평생을 함께하려 합니다.
+
+새로운 시작의 자리에
+소중한 분들을 모시고자 합니다.</p>
+    <div class="parents">
+      <p><span><b>박현배 · 김순임</b></span><span class="rel">의 아들</span><span><b>재형</b></span></p>
+      <p><span><b>문충식 · 이향미</b></span><span class="rel">의 딸</span><span><b>예솔</b></span></p>
+    </div>
+    <div class="contact-row" id="contact-row">
+      <button class="pill" type="button" data-open="dlg-contact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+        연락하기
+      </button>
+    </div>
+  </section>
+
+  <section class="wrap tint" aria-labelledby="t-date">
+    <h2 class="title" id="t-date"><span class="en">Wedding Day</span><span class="kr">예식 일시</span></h2>
+    <div class="cal-card">
+      <p class="cal-month" aria-hidden="true">March</p>
+      <div class="cal" id="cal" aria-label="2027년 3월 달력, 6일 예식"></div>
+      <div class="count" id="count" aria-hidden="true"></div>
+      <p class="cal-date">2027년 3월 6일<span>토요일 12시</span></p>
+      <p class="dday" id="dday" aria-live="polite"></p>
+    </div>
+  </section>
+
+
+  <section class="wrap" aria-labelledby="t-gallery">
+    <h2 class="title" id="t-gallery"><span class="en">Gallery</span><span class="kr">갤러리</span></h2>
+    <div class="pbook" id="gallery">
+      <div class="pb-nav">
+        <button type="button" class="pb-arrow" id="pb-prev" aria-label="이전 페이지">&lsaquo;</button>
+        <div class="pb-dots" id="pb-dots"></div>
+        <button type="button" class="pb-arrow" id="pb-next" aria-label="다음 페이지">&rsaquo;</button>
+      </div>
+      <div class="pb-pages" id="pb-pages"></div>
+    </div>
+  </section>
+
+  <span class="vline" aria-hidden="true"></span>
+
+  <section class="wrap" aria-labelledby="t-way">
+    <h2 class="title" id="t-way"><span class="en">Location</span><span class="kr">오시는 길</span></h2>
+    <p class="venue-addr">서울 서초구 강남대로 213<span class="venue-hall">엘타워 6층 그레이스홀</span></p>
+    <button class="sketch" type="button" id="sketch-btn" aria-label="약도 크게 보기">
+      <img src="../photos/map.jpg?v=15" alt="약도: 양재역 9번 출구 옆 엘타워. 위쪽 도곡동, 아래쪽 사당동, 왼쪽 강남역, 오른쪽 성남 방향. 주변에 서초구청, 서초문화예술회관" width="2444" height="1421" loading="lazy">
+    </button>
+    <div class="map" id="naver-map" role="img" aria-label="엘타워 양재 위치 지도" hidden></div>
+    <div class="navs">
+      <a id="nav-naver" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 22s-7.5-6.4-7.5-12.5a7.5 7.5 0 0 1 15 0C19.5 15.6 12 22 12 22Zm0-9.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/></svg>네이버지도</a>
+      <a id="nav-tmap" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v4.5h-5.5V21h-5V8.5H4Z"/></svg>티맵</a>
+      <a id="nav-kakao" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 2.5 2.5 10.6l7.6 3.3 3.3 7.6Z"/></svg>카카오맵</a>
+    </div>
+    <div class="ways">
+      <div class="way"><h3><svg class="way-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5 11h14" stroke="currentColor" stroke-width="1.6"/><circle cx="9" cy="14" r="1.1" fill="currentColor"/><circle cx="15" cy="14" r="1.1" fill="currentColor"/><path d="M8.5 17 6.5 21M15.5 17l2 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>지하철</h3><p><span class="line l3">3</span><span class="line lsb">신분당</span>양재역 9번 출구</p></div>
+      <div class="way"><h3><svg class="way-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4.5 8.5h15M4.5 13h15" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="15.6" r="1" fill="currentColor"/><circle cx="15.5" cy="15.6" r="1" fill="currentColor"/><path d="M7.5 18v2.5M16.5 18v2.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>버스</h3><p>양재역 · 서초문화예술회관 하차</p></div>
+      <div class="way"><h3><svg class="way-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 17V7h3.2a3 3 0 0 1 0 6H10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>주차</h3><p>건물 내 주차장, 2시간 무료</p></div>
+    </div>
+  </section>
+
+  <hr class="divider info-line" aria-hidden="true">
+
+  <section class="wrap" aria-labelledby="t-info" id="sec-info">
+    <h2 class="title" id="t-info"><span class="en">Information</span><span class="kr">안내사항</span></h2>
+    <p class="body-text">본 예식은 <b class="info-em">동시예식(코스요리)</b>으로 진행됩니다.
+모든 분들께 부족함 없는 예식을 준비하기 위하여
+참석 및 식사 여부를 미리 여쭙고자 합니다.</p>
+    <p class="body-text info-ask">하단의 '참석 의사 전달하기' 버튼을 눌러
+참석 인원을 꼭 전달해 주세요.</p>
+  </section>
+
+  <hr class="divider" aria-hidden="true">
+
+  <section class="wrap" aria-labelledby="t-gb" id="sec-gb">
+    <h2 class="title" id="t-gb"><span class="en">Guestbook</span><span class="kr">방명록</span></h2>
+    <div class="gb-track" id="gb-list"></div>
+    <div class="gb-dots" id="gb-dots" aria-hidden="true"></div>
+    <div class="gb-actions">
+      <button class="ghost fill" type="button" data-open="dlg-gb-write">작성하기</button>
+      <button class="ghost" type="button" id="gb-all">전체보기</button>
+    </div>
+  </section>
+
+  <section class="wrap tint soft" aria-labelledby="t-acc" id="sec-acc">
+    <h2 class="title" id="t-acc"><span class="en">Account</span><span class="kr">마음 전하실 곳</span></h2>
+    <div id="accounts"></div>
+  </section>
+
+  <section class="ending" aria-label="맺음말">
+    <span class="vline" aria-hidden="true"></span>
+    <div class="ph"><span class="ph-label">마무리 사진 자리 · photos/ending.jpg</span><img src="../photos/ending.jpg" alt="" onerror="this.remove()"></div>
+    <div class="wrap">
+      <p class="quote">새로운 시작을 잊지 않고<br>서로를 더 아끼며 살겠습니다.<cite>재형 · 예솔</cite></p>
+    </div>
+  </section>
+
+  <footer class="wrap">
+    <div class="row">
+      <button class="pill" type="button" id="share-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>
+        청첩장 주소 복사하기
+      </button>
+    </div>
+  </footer>
+</main>
+
+<button class="fab" type="button" id="fab-rsvp" data-open="dlg-rsvp" hidden>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9 17 20 6"/></svg>
+  참석 의사 전달하기
+</button>
+
+<dialog class="modal" tabindex="-1" id="dlg-contact" aria-labelledby="dlg-contact-t">
+  <div class="modal-head"><h2 class="title" id="dlg-contact-t"><span class="en">Contact</span><span class="kr">연락하기</span></h2><button class="x" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="modal-body" id="contact-body"></div>
+</dialog>
+
+<dialog class="modal" tabindex="-1" id="dlg-gb-write" aria-labelledby="dlg-gbw-t">
+  <div class="modal-head"><h2 class="title" id="dlg-gbw-t"><span class="en">Guestbook</span><span class="kr">방명록 작성</span></h2><button class="x" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="modal-body">
+    <form id="gb-form" novalidate>
+      <div><label class="label" for="gb-name">이름</label><input class="field" id="gb-name" name="name" maxlength="20" autocomplete="name" placeholder="이름을 입력해 주세요"></div>
+      <div><label class="label" for="gb-msg">축하 메시지</label><textarea class="field" id="gb-msg" name="message" maxlength="300" placeholder="두 사람에게 전할 말을 남겨 주세요"></textarea></div>
+      <button class="submit" type="submit" id="gb-submit">남기기</button>
+      <p class="msg" id="gb-msg-out" role="status"></p>
+    </form>
+  </div>
+</dialog>
+
+<dialog class="modal" tabindex="-1" id="dlg-gb-all" aria-labelledby="dlg-gba-t">
+  <div class="modal-head"><h2 class="title" id="dlg-gba-t"><span class="en">Guestbook</span><span class="kr">방명록 전체보기</span></h2><button class="x" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="modal-body"><div class="gb-list" id="gb-all-list"></div></div>
+</dialog>
+
+<dialog class="modal" tabindex="-1" id="dlg-rsvp" aria-labelledby="dlg-rsvp-t">
+  <div class="modal-head"><h2 class="title" id="dlg-rsvp-t"><span class="en">R.S.V.P.</span><span class="kr">참석 의사 전달</span></h2><button class="x" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="modal-body">
+    <p class="modal-lead">식사 준비를 위해 참석 여부를 알려주세요.</p>
+    <form id="rsvp" novalidate>
+      <fieldset><legend class="label">어느 측 하객이신가요</legend>
+        <div class="seg"><input type="radio" name="side" id="side-g" value="신랑측" checked><label for="side-g">신랑측</label><input type="radio" name="side" id="side-b" value="신부측"><label for="side-b">신부측</label></div>
+      </fieldset>
+      <fieldset><legend class="label">참석 여부</legend>
+        <div class="seg"><input type="radio" name="attend" id="att-y" value="참석" checked><label for="att-y">참석할게요</label><input type="radio" name="attend" id="att-n" value="불참"><label for="att-n">참석이 어려워요</label></div>
+      </fieldset>
+      <div><label class="label" for="guest-name">성함</label><input class="field" id="guest-name" name="name" maxlength="20" autocomplete="name" placeholder="홍길동"></div>
+      <div id="count-field"><span class="label" id="count-label">본인 포함 인원</span>
+        <div class="stepper" role="group" aria-labelledby="count-label"><button type="button" id="count-minus" aria-label="인원 줄이기">−</button><output id="count-out" aria-live="polite">1명</output><button type="button" id="count-plus" aria-label="인원 늘리기">+</button></div>
+      </div>
+      <fieldset id="meal-field"><legend class="label">식사 여부</legend>
+        <div class="seg"><input type="radio" name="meal" id="meal-y" value="식사함" checked><label for="meal-y">식사함</label><input type="radio" name="meal" id="meal-n" value="안 함"><label for="meal-n">안 함</label><input type="radio" name="meal" id="meal-u" value="미정"><label for="meal-u">미정</label></div>
+      </fieldset>
+      <button class="submit" type="submit" id="rsvp-submit">전달하기</button>
+      <p class="msg" id="rsvp-msg" role="status"></p>
+    </form>
+  </div>
+</dialog>
+
+<dialog class="viewer" id="viewer" aria-label="사진 크게 보기">
+  <div class="v-bar"><span id="v-count">1 / 12</span><button class="v-btn" type="button" id="v-close" aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="v-stage" id="v-stage"></div>
+  <div class="v-nav" id="v-nav">
+    <button class="v-btn" type="button" id="v-prev" aria-label="이전 사진"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+    <button class="v-btn" type="button" id="v-next" aria-label="다음 사진"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ===== 설정: 실제 정보로 바꾸는 곳 ===== */
+// 갤러리 사진을 바꾸면 이 숫자를 1 올리기 (휴대폰·브라우저에 남은 예전 사진 대신 새 사진을 불러옴)
+var PHOTO_VER = 9;
+var CONFIG = {
+  // Google Apps Script 웹 앱 URL (참석 회신·방명록 저장). 비워 두면 예시 모드.
+  // 방명록 표시 여부. 다시 보이게 하려면 true 로 바꾸기
+  SHOW_GUESTBOOK: false,
+  ENDPOINT: 'https://script.google.com/macros/s/AKfycbyUna-YtzFDk7DtZOmTm7d2AmH4hFId43NsYd8Ws3txq4TaMkSqIRw-gUtPy3ZvN6mgTA/exec',
+  // 네이버 클라우드 플랫폼 Maps Client ID. 비워 두면 지도 칸 숨김
+  NAVER_MAP_KEY: '',
+  // 지도 앱에서 검색할 이름
+  VENUE: { name: '엘타워 양재', query: '서울 서초구 강남대로 213', lat: 37.48238, lng: 127.035618 },
+  // 월은 실제보다 1 작게 (3월 → 2)
+  WEDDING: new Date(2027, 2, 6, 12, 0),
+  // 갤러리 사진: photos/01.jpg … 16.jpg (작은 미리보기는 photos/thumbs/ 에 같은 이름으로)
+  PHOTOS: Array.from({ length: 16 }, function (_, i) { return '../photos/' + String(i + 1).padStart(2, '0') + '.jpg?v=' + PHOTO_VER; }),
+  // tel 을 채우면 '연락하기' 버튼이 나타납니다
+  CONTACTS: [
+    { side: '신랑측', people: [
+      { rel: '신랑', name: '박재형', tel: '' },
+      { rel: '아버지', name: '박현배', tel: '' },
+      { rel: '어머니', name: '김순임', tel: '' } ] },
+    { side: '신부측', people: [
+      { rel: '신부', name: '문예솔', tel: '' },
+      { rel: '아버지', name: '문충식', tel: '' },
+      { rel: '어머니', name: '이향미', tel: '' } ] }
+  ],
+  // num 을 채우면 '마음 전하실 곳'이 나타납니다. kakaopay: 카카오페이 송금 링크 (없으면 비워 두기)
+  ACCOUNTS: [
+    { side: '신랑측', people: [
+      { rel: '신랑', name: '박재형', bank: '신한', num: '110-342-491697', kakaopay: '' },
+      { rel: '아버지', name: '박현배', bank: '우리', num: '1002-230-784832', kakaopay: '' },
+      { rel: '어머니', name: '김순임', bank: '국민', num: '614102-01-011048', kakaopay: '' } ] },
+    { side: '신부측', people: [
+      { rel: '신부', name: '문예솔', bank: '신한', num: '110-382-140715', kakaopay: '' },
+      { rel: '아버지', name: '문충식', bank: '하나', num: '634-247533-00108', kakaopay: '' },
+      { rel: '어머니', name: '이향미', bank: '국민', num: '770601-00-059883', kakaopay: '' } ] }
+  ]};
+/* ===================================== */
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function two(n) { return String(n).padStart(2, '0'); }
+
+  var toast = $('toast'), toastTimer;
+  function showToast(t) { toast.textContent = t; toast.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2000); }
+  function fallbackCopy(text) {
+    try { var ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select(); var ok = document.execCommand('copy'); ta.remove(); return ok; } catch (e) { return false; }
+  }
+  function copy(text, label) {
+    var done = function () { showToast(label + ' 복사했습니다'); };
+    var fail = function () { fallbackCopy(text) ? done() : showToast('길게 눌러 직접 복사해 주세요'); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fail); else fail();
+  }
+
+  function open(d) { if (d.showModal) d.showModal(); else d.setAttribute('open', ''); if (d.classList.contains('modal')) d.focus(); }
+  function close(d) { if (d.close) d.close(); else d.removeAttribute('open'); }
+  document.querySelectorAll('[data-open]').forEach(function (b) { b.addEventListener('click', function () { open($(b.getAttribute('data-open'))); }); });
+  document.querySelectorAll('dialog').forEach(function (d) {
+    d.querySelectorAll('[data-close]').forEach(function (b) { b.addEventListener('click', function () { close(d); }); });
+    d.addEventListener('click', function (e) { if (e.target === d && d.classList.contains('modal')) close(d); });
+  });
+
+  // Sections that wait for real data stay hidden until it is filled in
+  var hasTel = CONFIG.CONTACTS.some(function (g) { return g.people.some(function (p) { return p.tel; }); });
+  var hasAcc = CONFIG.ACCOUNTS.some(function (g) { return g.people.some(function (p) { return p.num; }); });
+  $('contact-row').hidden = !hasTel;
+  $('sec-acc').hidden = !hasAcc;
+  $('sec-gb').hidden = !CONFIG.ENDPOINT || !CONFIG.SHOW_GUESTBOOK;
+  // the divider before the guestbook goes with it; without the guestbook, Location runs straight into the dark Account block
+  var gbLine = $('sec-gb').previousElementSibling;
+  if (gbLine && gbLine.classList.contains('divider')) gbLine.hidden = $('sec-gb').hidden;
+  if ($('sec-gb').hidden) $('sec-info').classList.add('before-tint');
+  var fab = $('fab-rsvp');
+  fab.hidden = !CONFIG.ENDPOINT;
+  // Show the floating button once the cover has scrolled away, hide it at the footer and while a sheet is open
+  if (CONFIG.ENDPOINT) {
+    var coverGone = false, footerIn = false;
+    var syncFab = function () { fab.classList.toggle('show', coverGone && !footerIn && !document.querySelector('dialog[open]')); };
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (e) { coverGone = !e[0].isIntersecting; syncFab(); }, { threshold: 0.35 }).observe(document.querySelector('.cover'));
+      new IntersectionObserver(function (e) { footerIn = e[0].isIntersecting; syncFab(); }).observe(document.querySelector('footer'));
+    } else { coverGone = true; syncFab(); }
+    document.querySelectorAll('dialog').forEach(function (d) { d.addEventListener('close', syncFab); });
+    fab.addEventListener('click', function () { setTimeout(syncFab, 0); });
+  }
+
+  // Contacts
+  var cb = $('contact-body');
+  var phoneIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>';
+  var smsIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H8l-4 4V5Z"/></svg>';
+  CONFIG.CONTACTS.forEach(function (g) {
+    var box = el('div', 'contact-group'); box.appendChild(el('h3', null, g.side === '신랑측' ? 'GROOM' : 'BRIDE'));
+    g.people.filter(function (p) { return p.tel; }).forEach(function (p) {
+      var row = el('div', 'contact');
+      var who = el('div', 'who'); who.appendChild(el('small', null, p.rel)); who.appendChild(document.createTextNode(p.name)); who.appendChild(el('span', 'num', p.tel));
+      var acts = el('div', 'acts');
+      var tel = el('a', 'round'); tel.href = 'tel:' + p.tel.replace(/-/g, ''); tel.innerHTML = phoneIcon; tel.setAttribute('aria-label', p.name + '에게 전화');
+      var sms = el('a', 'round'); sms.href = 'sms:' + p.tel.replace(/-/g, ''); sms.innerHTML = smsIcon; sms.setAttribute('aria-label', p.name + '에게 문자');
+      acts.appendChild(tel); acts.appendChild(sms);
+      row.appendChild(who); row.appendChild(acts); box.appendChild(row);
+    });
+    cb.appendChild(box);
+  });
+
+  // Calendar + countdown
+  var W = CONFIG.WEDDING, WD = new Date(W.getFullYear(), W.getMonth(), W.getDate());
+  var cal = $('cal');
+  ['일', '월', '화', '수', '목', '금', '토'].forEach(function (d, i) { cal.appendChild(el('div', 'dow' + (i === 0 ? ' sun' : ''), d)); });
+  var first = new Date(W.getFullYear(), W.getMonth(), 1).getDay(), last = new Date(W.getFullYear(), W.getMonth() + 1, 0).getDate();
+  for (var i = 0; i < first; i++) cal.appendChild(el('div'));
+  for (var day = 1; day <= last; day++) {
+    var c = el('div', 'd' + ((first + day - 1) % 7 === 0 ? ' sun' : '') + (day === W.getDate() ? ' on' : ''));
+    c.appendChild(el('span', null, day)); cal.appendChild(c);
+  }
+  // Hand-drawn pen loop around the wedding day, drawn in when the calendar comes into view
+  var onDay = cal.querySelector('.on span');
+  if (onDay) {
+    onDay.insertAdjacentHTML('beforeend', '<svg class="pen-ring" viewBox="0 0 60 50" aria-hidden="true"><path pathLength="1" d="M13 39 C4 30 7 12 25 7 C42 3 57 11 55 25 C53 40 37 46 22 44 C16 43 10 39 8 34"/></svg>');
+    if ('IntersectionObserver' in window) {
+      var penIo = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { onDay.classList.add('drawn'); penIo.disconnect(); } }, { threshold: 1 });
+      penIo.observe(onDay);
+    } else onDay.classList.add('drawn');
+  }
+  var count = $('count'), dday = $('dday');
+  function tick() {
+    var diff = W - new Date();
+    if (diff <= 0) { count.hidden = true; dday.textContent = new Date().toDateString() === WD.toDateString() ? 'D-Day' : 'Thank you'; return; }
+    var d = Math.floor(diff / 864e5), h = Math.floor(diff / 36e5) % 24, m = Math.floor(diff / 6e4) % 60, s = Math.floor(diff / 1e3) % 60;
+    count.innerHTML = '<div><b>' + d + '</b><small>DAYS</small></div><i>:</i><div><b>' + two(h) + '</b><small>HOUR</small></div><i>:</i><div><b>' + two(m) + '</b><small>MIN</small></div><i>:</i><div><b>' + two(s) + '</b><small>SEC</small></div>';
+    var today = new Date(); today.setHours(0, 0, 0, 0);
+    dday.textContent = 'D-' + Math.round((WD - today) / 864e5);
+  }
+  tick(); setInterval(tick, 1000);
+
+  // Gallery + viewer
+  var loaded = [];
+  // 앨범: 3x3 (9장)만 보여주고, 사진이 더 있으면 9번째 칸에 '+N More' 표시 (누르면 전체 사진 보기)
+  var pbPages = $('pb-pages'), pbDots = $('pb-dots'), pages = [], dots = [], pg = 0;
+  var perPage = 9, nPages = 1, extra = Math.max(0, CONFIG.PHOTOS.length - perPage);
+  for (var p = 0; p < nPages; p++) {
+    var page = el('div', 'pb-page'), items = CONFIG.PHOTOS.slice(p * perPage, (p + 1) * perPage);
+    items.forEach(function (src, k) {
+      var i = p * perPage + k;
+      var b = el('button', 'pb-item'); b.type = 'button'; b.setAttribute('aria-label', '사진 ' + (i + 1) + ' 크게 보기');
+      b.style.setProperty('--d', (k % 3) * 110 + 'ms');
+      var img = el('img'); img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.draggable = false; img.src = src.replace('photos/', 'photos/thumbs/');
+      img.onload = function () { loaded[i] = true; };
+      b.appendChild(img); b.addEventListener('click', function () { openViewer(CONFIG.PHOTOS, i, loaded); });
+      if (extra && k === perPage - 1) { b.appendChild(el('span', 'pb-more', '+' + extra + ' More')); b.setAttribute('aria-label', '사진 ' + (i + 1) + ' 크게 보기, 사진 ' + extra + '장 더 있음'); }
+      page.appendChild(b);
+    });
+    pbPages.appendChild(page); pages.push(page);
+    var d = el('button', '', String(p + 1)); d.type = 'button'; d.setAttribute('aria-label', (p + 1) + '페이지');
+    (function (n) { d.addEventListener('click', function () { showPage(n); }); })(p);
+    pbDots.appendChild(d); dots.push(d);
+  }
+  function showPage(n) {
+    if (n < 0 || n >= nPages) return;
+    pg = n;
+    pages.forEach(function (x, j) { x.classList.toggle('on', j === n); });
+    dots.forEach(function (x, j) { x.setAttribute('aria-current', j === n ? 'true' : 'false'); });
+    $('pb-prev').disabled = n === 0; $('pb-next').disabled = n === nPages - 1;
+  }
+  $('pb-prev').addEventListener('click', function () { showPage(pg - 1); });
+  $('pb-next').addEventListener('click', function () { showPage(pg + 1); });
+  var pbx = null;
+  pbPages.addEventListener('touchstart', function (e) { pbx = e.touches[0].clientX; }, { passive: true });
+  pbPages.addEventListener('touchend', function (e) { if (pbx === null) return; var dx = e.changedTouches[0].clientX - pbx; pbx = null; if (Math.abs(dx) > 50) showPage(pg + (dx < 0 ? 1 : -1)); });
+  if (nPages < 2) $('gallery').querySelector('.pb-nav').hidden = true;
+  // photos past the 9th have no tile; mark them viewable so the viewer shows them
+  for (var x = perPage; x < CONFIG.PHOTOS.length; x++) loaded[x] = true;
+  // 사진이 화면에 들어올 때 한 장씩 아래에서 떠오름
+  var pbItems = [].slice.call(pbPages.querySelectorAll('.pb-item'));
+  if ('IntersectionObserver' in window) {
+    var pbIo = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('up'); pbIo.unobserve(e.target); } }); }, { rootMargin: '0px 0px -12% 0px' });
+    pbItems.forEach(function (it) { pbIo.observe(it); });
+  } else pbItems.forEach(function (it) { it.classList.add('up'); });
+  showPage(0);
+  var viewer = $('viewer'), stage = $('v-stage'), vCount = $('v-count');
+  var vList = [], vLoaded = [], cur = 0;
+  var track = null;
+  function renderViewer() {
+    stage.textContent = '';
+    track = el('div', 'v-track');
+    vList.forEach(function (src, i) {
+      var sl = el('div', 'v-slide');
+      if (vLoaded[i]) { var img = el('img'); img.draggable = false; img.decoding = 'async'; img.src = src; img.alt = '사진 ' + (i + 1); sl.appendChild(img); }
+      else sl.appendChild(el('div', 'v-ph', vList.length > 1 ? '사진 ' + (i + 1) + ' 자리' : '약도 이미지 자리 · photos/map.jpg'));
+      track.appendChild(sl);
+    });
+    stage.appendChild(track);
+    $('v-nav').style.visibility = vList.length > 1 ? 'visible' : 'hidden';
+    go(cur, false);
+  }
+  function go(n, anim) {
+    cur = Math.max(0, Math.min(vList.length - 1, n));
+    track.style.transition = anim === false ? 'none' : '';
+    track.style.transform = 'translateX(' + (-cur * 100) + '%)';
+    vCount.textContent = vList.length > 1 ? (cur + 1) + ' / ' + vList.length : '약도';
+    $('v-prev').disabled = cur === 0; $('v-next').disabled = cur === vList.length - 1;
+  }
+  function openViewer(list, i, ld) { vList = list; vLoaded = ld; cur = i; renderViewer(); open(viewer); viewer.setAttribute('tabindex', '-1'); viewer.focus({ preventScroll: true }); }
+  function step(dir) { if (vList.length < 2) return; go(cur + dir); }
+  $('v-prev').addEventListener('click', function () { step(-1); });
+  $('v-next').addEventListener('click', function () { step(1); });
+  $('v-close').addEventListener('click', function () { close(viewer); });
+  viewer.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
+  // 손가락을 따라 밀리고, 놓으면 부드럽게 다음 사진으로
+  var sx = null, sy = 0, dx = 0, drag = false, sw = 1;
+  stage.addEventListener('touchstart', function (e) {
+    if (e.touches.length > 1 || vList.length < 2) { sx = null; return; }
+    sx = e.touches[0].clientX; sy = e.touches[0].clientY; dx = 0; drag = false; sw = stage.clientWidth || 1;
+    track.style.transition = 'none';
+  }, { passive: true });
+  stage.addEventListener('touchmove', function (e) {
+    if (sx === null || e.touches.length > 1) return;
+    dx = e.touches[0].clientX - sx; var dy = e.touches[0].clientY - sy;
+    if (!drag && Math.abs(dx) > 6 && Math.abs(dx) > Math.abs(dy)) drag = true;
+    if (!drag) return;
+    var edge = (cur === 0 && dx > 0) || (cur === vList.length - 1 && dx < 0);
+    track.style.transform = 'translateX(calc(' + (-cur * 100) + '% + ' + (edge ? dx * 0.3 : dx) + 'px))';
+  }, { passive: true });
+  stage.addEventListener('touchend', function () {
+    if (sx === null) return; sx = null;
+    if (drag && Math.abs(dx) > sw * 0.18) go(cur + (dx < 0 ? 1 : -1)); else go(cur);
+  });
+
+  // 사진 보기: 확대 제스처·길게 눌러 저장 막기
+  function vOpen() { return viewer.hasAttribute('open'); }
+  // 페이지 전체 확대 막기 (iOS 사파리는 viewport 설정을 무시해서 제스처를 직접 막음)
+  ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (t) { document.addEventListener(t, function (e) { e.preventDefault(); }, { passive: false }); });
+  document.addEventListener('touchmove', function (e) { if (e.touches.length > 1 || (e.scale && e.scale !== 1)) e.preventDefault(); }, { passive: false });
+  var lastTap = 0;
+  stage.addEventListener('touchend', function (e) { var t = Date.now(); if (t - lastTap < 320) e.preventDefault(); lastTap = t; }, { passive: false });
+  document.addEventListener('contextmenu', function (e) { if (e.target.closest && e.target.closest('.viewer, .pbook')) e.preventDefault(); });
+  // Sketch map opens full screen
+  $('sketch-btn').addEventListener('click', function () { openViewer(['../photos/map.jpg?v=15'], 0, [true]); });
+
+  // Naver map (shown only when NAVER_MAP_KEY is set)
+  if (CONFIG.NAVER_MAP_KEY) {
+    var ms = document.createElement('script');
+    ms.src = 'https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId=' + encodeURIComponent(CONFIG.NAVER_MAP_KEY);
+    ms.onload = function () {
+      var el = $('naver-map'); el.hidden = false;
+      var pos = new naver.maps.LatLng(CONFIG.VENUE.lat, CONFIG.VENUE.lng);
+      var map = new naver.maps.Map(el, { center: pos, zoom: 17, scrollWheel: false, draggable: true, zoomControl: true, zoomControlOptions: { position: naver.maps.Position.TOP_RIGHT } });
+      new naver.maps.Marker({ position: pos, map: map });
+    };
+    document.head.appendChild(ms);
+  }
+
+  // Navigation links
+  var V = CONFIG.VENUE, q = encodeURIComponent(V.name), qa = encodeURIComponent(V.query);
+  $('nav-naver').href = 'https://map.naver.com/p/search/' + q;
+  $('nav-kakao').href = 'https://map.kakao.com/link/search/' + q;
+  $('nav-tmap').href = 'tmap://search?name=' + qa;
+  $('nav-tmap').addEventListener('click', function () { setTimeout(function () { if (!document.hidden) showToast('티맵 앱이 설치되어 있어야 열립니다'); }, 1500); });
+
+  // Accounts: 신랑측 / 신부측 tabs, each with its people's accounts
+  var accBox = $('accounts');
+  var tabs = el('div', 'acc-tabs'); tabs.setAttribute('role', 'tablist'); tabs.setAttribute('aria-label', '계좌 구분');
+  accBox.appendChild(tabs);
+  var tabBtns = [], panels = [];
+  CONFIG.ACCOUNTS.forEach(function (g, gi) {
+    var people = g.people.filter(function (p) { return p.num; });
+    if (!people.length) return;
+    var tb = el('button', null, g.side); tb.type = 'button'; tb.id = 'acc-tab-' + gi;
+    tb.setAttribute('role', 'tab'); tb.setAttribute('aria-controls', 'acc-panel-' + gi);
+    var panel = el('div', 'acc-panel'); panel.id = 'acc-panel-' + gi; panel.setAttribute('role', 'tabpanel'); panel.setAttribute('aria-labelledby', tb.id);
+    people.forEach(function (p) {
+      var row = el('div', 'acc-row'), info = el('div', 'acc-info');
+      var head = el('div', 'acc-head'); head.appendChild(el('span', null, p.rel)); head.appendChild(el('b', null, p.name));
+      info.appendChild(head); info.appendChild(el('div', 'acc-num', p.bank + ' ' + p.num));
+      var btns = el('div', 'acc-btns');
+      var cp = el('button', 'copy', '복사하기'); cp.type = 'button';
+      cp.setAttribute('aria-label', p.rel + ' ' + p.name + ' 계좌번호 복사하기');
+      cp.addEventListener('click', function () { copy(p.bank + ' ' + p.num, '계좌번호를'); });
+      btns.appendChild(cp);
+      if (p.kakaopay) { var kp = el('a', 'kpay', 'pay'); kp.href = p.kakaopay; kp.target = '_blank'; kp.rel = 'noopener'; kp.setAttribute('aria-label', p.name + ' 카카오페이로 송금'); btns.appendChild(kp); }
+      row.appendChild(info); row.appendChild(btns); panel.appendChild(row);
+    });
+    tabs.appendChild(tb); accBox.appendChild(panel); tabBtns.push(tb); panels.push(panel);
+  });
+  function selectTab(i, focus) {
+    tabBtns.forEach(function (b, j) { var on = i === j; b.setAttribute('aria-selected', String(on)); b.tabIndex = on ? 0 : -1; panels[j].hidden = !on; });
+    if (focus) tabBtns[i].focus();
+  }
+  tabBtns.forEach(function (b, i) {
+    b.addEventListener('click', function () { selectTab(i); });
+    b.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); selectTab((i + (e.key === 'ArrowRight' ? 1 : tabBtns.length - 1)) % tabBtns.length, true); }
+    });
+  });
+  if (tabBtns.length) selectTab(0);
+  if (tabBtns.length < 2) tabs.hidden = true;
+
+  function post(payload) {
+    return fetch(CONFIG.ENDPOINT, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload) });
+  }
+
+  // Guestbook
+  var entries = [];
+  function gbItem(e) {
+    var it = el('div', 'gb-item'); it.appendChild(el('p', null, e.message));
+    var meta = el('div', 'gb-meta'); meta.appendChild(el('b', null, e.name)); meta.appendChild(el('span', null, e.date)); it.appendChild(meta);
+    return it;
+  }
+  var gbList = $('gb-list'), gbDots = $('gb-dots');
+  function renderGb() {
+    gbList.textContent = ''; gbDots.textContent = '';
+    var shown = entries.slice(0, 8);
+    shown.forEach(function (e, i) { gbList.appendChild(gbItem(e)); gbDots.appendChild(el('span', i === 0 ? 'on' : '')); });
+    if (!entries.length) gbList.appendChild(el('p', 'gb-tag', '첫 번째 축하 메시지를 남겨 주세요.'));
+    gbDots.hidden = shown.length < 2;
+    gbList.scrollLeft = 0;
+  }
+  gbList.addEventListener('scroll', function () {
+    var w = gbList.firstElementChild ? gbList.firstElementChild.getBoundingClientRect().width + 10 : 1;
+    var idx = Math.round(gbList.scrollLeft / w);
+    [].forEach.call(gbDots.children, function (d, i) { d.className = i === idx ? 'on' : ''; });
+  }, { passive: true });
+  renderGb();
+  if (CONFIG.ENDPOINT) {
+    renderGb();
+    fetch(CONFIG.ENDPOINT + '?type=guestbook').then(function (r) { return r.json(); }).then(function (rows) {
+      if (Array.isArray(rows)) { entries = rows; renderGb(); }
+    }).catch(function () { gbList.textContent = ''; gbDots.hidden = true; gbList.appendChild(el('p', 'gb-tag', '방명록을 불러오지 못했습니다. 잠시 후 새로고침해 주세요.')); });
+  }
+  $('gb-all').addEventListener('click', function () {
+    var l = $('gb-all-list'); l.textContent = '';
+    if (!entries.length) l.appendChild(el('p', 'gb-tag', '아직 남겨진 메시지가 없습니다.'));
+    entries.forEach(function (e) { l.appendChild(gbItem(e)); });
+    open($('dlg-gb-all'));
+  });
+  var gbForm = $('gb-form'), gbOut = $('gb-msg-out'), gbSubmit = $('gb-submit');
+  gbForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = gbForm.name.value.trim(), message = gbForm.message.value.trim();
+    if (!name || !message) { gbOut.className = 'msg err'; gbOut.textContent = !name ? '이름을 입력해 주세요.' : '메시지를 입력해 주세요.'; (!name ? gbForm.name : gbForm.message).focus(); return; }
+    if (!CONFIG.ENDPOINT) { gbOut.className = 'msg'; gbOut.textContent = '예시 화면이라 저장되지 않습니다.'; return; }
+    gbSubmit.disabled = true; gbOut.className = 'msg'; gbOut.textContent = '남기는 중입니다.';
+    post({ type: 'guestbook', name: name, message: message }).then(function () {
+      var now = new Date();
+      entries.unshift({ name: name, message: message, date: now.getFullYear() + '.' + two(now.getMonth() + 1) + '.' + two(now.getDate()) });
+      renderGb(); gbForm.reset(); gbOut.textContent = '';
+      close($('dlg-gb-write')); showToast('방명록을 남겼습니다');
+    }, function () { gbOut.className = 'msg err'; gbOut.textContent = '남기지 못했습니다. 인터넷 연결을 확인하고 다시 눌러 주세요.'; })
+      .then(function () { gbSubmit.disabled = false; });
+  });
+
+  // RSVP
+  var form = $('rsvp'), n = 1, out = $('count-out'), minus = $('count-minus'), plus = $('count-plus');
+  function renderCount() { out.textContent = n + '명'; minus.disabled = n <= 1; plus.disabled = n >= 6; }
+  minus.addEventListener('click', function () { if (n > 1) { n--; renderCount(); } });
+  plus.addEventListener('click', function () { if (n < 6) { n++; renderCount(); } });
+  renderCount();
+  function syncAttend() { var y = form.attend.value === '참석'; $('count-field').hidden = !y; $('meal-field').hidden = !y; }
+  form.querySelectorAll('input[name="attend"]').forEach(function (r) { r.addEventListener('change', syncAttend); });
+  syncAttend();
+  var rMsg = $('rsvp-msg'), rSubmit = $('rsvp-submit');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = form.name.value.trim();
+    if (!name) { rMsg.className = 'msg err'; rMsg.textContent = '성함을 입력해 주세요.'; form.name.focus(); return; }
+    var y = form.attend.value === '참석';
+    if (!CONFIG.ENDPOINT) { rMsg.className = 'msg'; rMsg.textContent = '예시 화면이라 회신이 저장되지 않습니다.'; return; }
+    rSubmit.disabled = true; rMsg.className = 'msg'; rMsg.textContent = '전달하는 중입니다.';
+    post({ type: 'rsvp', side: form.side.value, name: name, attend: form.attend.value, count: y ? n : 0, meal: y ? form.meal.value : '-' }).then(function () {
+      rMsg.textContent = ''; close($('dlg-rsvp'));
+      showToast(y ? '참석 의사를 전달했습니다. 감사합니다' : '마음 써 주셔서 감사합니다');
+    }, function () { rMsg.className = 'msg err'; rMsg.textContent = '전달하지 못했습니다. 인터넷 연결을 확인하고 다시 눌러 주세요.'; })
+      .then(function () { rSubmit.disabled = false; });
+  });
+
+  // Scroll reveal: content is visible by default; hiding only starts once the observer is ready
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if ('IntersectionObserver' in window && !reduce) {
+    var targets = document.querySelectorAll('section .title, section .body-text, .parents, .contact-row, .cal-card, .join-grid, .join .ph, .pb-nav, .venue-name, .venue-addr, .sketch, .navs, .ways, .gb-track, .gb-actions, .rsvp-card, .acc-intro, #accounts, .ending .ph, .ending-title, .quote');
+    var io = new IntersectionObserver(function (list) {
+      list.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    targets.forEach(function (t) {
+      var r = t.getBoundingClientRect();
+      t.classList.add('rv');
+      if (r.top < innerHeight) t.classList.add('in'); else io.observe(t);
+    });
+    document.documentElement.classList.add('reveal-on');
+
+    // Cover: lock height once (address bar show/hide no longer resizes it) and zoom slowly over a long scroll
+    var cover = document.querySelector('.cover'), coverImg = cover && cover.querySelector('.ph > img'), lastW = innerWidth;
+    function lockCover() { document.documentElement.style.setProperty('--cover-h', innerHeight + 'px'); }
+    lockCover();
+    addEventListener('resize', function () { if (innerWidth !== lastW || scrollY < 40) { lastW = innerWidth; lockCover(); } });   // also re-lock while still on the cover (in-app browsers show their toolbars after load)
+    var zTick = false;
+    function coverZoom() {
+      zTick = false; if (!coverImg) return;
+      var dist = cover.offsetHeight * 1.6;                       // zoom spreads over 1.6x the cover height
+      var t = Math.min(Math.max(scrollY / dist, 0), 1);
+      var base = parseFloat(getComputedStyle(cover).getPropertyValue('--zoom')) || 1;
+      coverImg.style.transform = 'scale(' + (base * (1 + t * 0.06)).toFixed(4) + ')';   // max 6% larger
+    }
+    addEventListener('scroll', function () { if (!zTick) { zTick = true; requestAnimationFrame(coverZoom); } }, { passive: true });
+    coverZoom();
+
+    // Parallax on the middle and ending photos
+    var pars = [].slice.call(document.querySelectorAll('.parallax'));
+    var ticking = false;
+    function para() {
+      ticking = false;
+      pars.forEach(function (box) {
+        var img = box.querySelector('img'); if (!img) return;
+        var r = box.getBoundingClientRect();
+        if (r.bottom < 0 || r.top > innerHeight) return;
+        var p = (r.top + r.height / 2 - innerHeight / 2) / innerHeight;
+        img.style.transform = 'translate3d(0,' + (p * -8).toFixed(2) + '%,0)';
+      });
+    }
+    addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(para); } }, { passive: true });
+    para();
+  }
+
+  // Share
+  $('share-link').addEventListener('click', function () { copy(location.href, '청첩장 주소를'); });
+})();
+</script>
+<script>
+// Cover intro (A): names rise → "We're getting married" types → photo unveils → date & hall type
+(function () {
+  var cov = document.querySelector('.cover.editorial');
+  if (!cov || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var t1 = cov.querySelector('.t1'), ph = cov.querySelector('.ph'), hint = cov.querySelector('.scroll-hint');
+  var lines = ['.t2', '.when', '.hall'].map(function (q) { return cov.querySelector(q); }).filter(Boolean);
+  var timers = [], done = false;
+  cov.classList.add('intro');
+  var tw = lines.map(function (el) {
+    var text = el.textContent, on = document.createElement('span'), off = document.createElement('span'), caret = document.createElement('i');
+    el.setAttribute('aria-label', text);
+    on.setAttribute('aria-hidden', 'true'); off.setAttribute('aria-hidden', 'true');
+    off.className = 'tw-off'; off.textContent = text; caret.className = 'tw-caret';
+    el.textContent = ''; el.appendChild(on); el.appendChild(off);
+    return { el: el, text: text, on: on, off: off, caret: caret };
+  });
+  function later(fn, ms) { timers.push(setTimeout(fn, ms)); }
+  function type(t, start, speed, keepCaret) {
+    later(function () { t.el.insertBefore(t.caret, t.off); }, start);
+    for (var n = 1; n <= t.text.length; n++) (function (n) {
+      later(function () { t.on.textContent = t.text.slice(0, n); t.off.textContent = t.text.slice(n); }, start + n * speed);
+    })(n);
+    later(function () { if (!keepCaret) t.caret.remove(); }, start + t.text.length * speed + (keepCaret ? 0 : 60));
+    return start + t.text.length * speed;
+  }
+  function finish() {
+    if (done) return; done = true;
+    timers.forEach(clearTimeout);
+    tw.forEach(function (t) { t.el.textContent = t.text; t.el.removeAttribute('aria-label'); });
+    cov.classList.remove('intro');
+    ['scroll', 'touchstart', 'pointerdown', 'keydown'].forEach(function (ev) { removeEventListener(ev, finish); });
+  }
+  later(function () { t1.classList.add('show'); }, 80);
+  var end = 700;
+  if (tw[0]) end = type(tw[0], 700, 38);
+  later(function () { ph.classList.add('show'); }, 1200);
+  var next = Math.max(end, 2200) + 120;
+  for (var i = 1; i < tw.length; i++) next = type(tw[i], next, 34, i === tw.length - 1) + 160;
+  later(function () { hint && hint.classList.add('show'); }, next + 200);
+  later(finish, next + 1600);
+  ['scroll', 'touchstart', 'pointerdown', 'keydown'].forEach(function (ev) { addEventListener(ev, finish, { passive: true }); });
+})();
+</script>
+</body>
+</html>
