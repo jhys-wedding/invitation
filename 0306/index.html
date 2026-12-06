@@ -693,7 +693,7 @@ section[aria-labelledby="t-way"] { padding-bottom: 56px; }
 .bus-field { }
 .bus-note { margin: -2px 0 12px; font-size: 13px; line-height: 1.7; color: var(--muted); }
 .bus-note b { color: var(--ink); font-weight: 700; }
-.bus-sub { display: block; margin-top: 8px; font-size: 12px; line-height: 1.6; }
+.bus-sub { display: block; margin-top: 8px; }
 .bus-count { margin-top: 14px; }
 .info-em { color: var(--ink); font-weight: 700; }
 .info-ask { margin-top: 28px; color: var(--ink); font-weight: 700; }
@@ -872,7 +872,7 @@ section[aria-labelledby="t-way"] { padding-bottom: 56px; }
         <div class="seg"><input type="radio" name="meal" id="meal-y" value="식사함" checked><label for="meal-y">식사함</label><input type="radio" name="meal" id="meal-n" value="안 함"><label for="meal-n">안 함</label><input type="radio" name="meal" id="meal-u" value="미정"><label for="meal-u">미정</label></div>
       </fieldset>
       <fieldset id="bus-field" class="bus-field"><legend class="label">대절버스 이용</legend>
-        <p class="bus-note">대전에서 출발하는 <b>왕복</b> 대절버스를 이용하실 수 있습니다.<br>좌석 준비를 위해 탑승 여부를 알려 주세요.<br><span class="bus-sub">대전 출발 시간·장소와 예식 후 복귀 시간·장소는<br>참석 인원 확인 후 별도로 안내드리겠습니다.</span></p>
+        <p class="bus-note"><b>대전</b>에서 출발하는 <b>왕복 대절버스</b>를 이용하실 수 있습니다.<br>좌석 준비를 위해 탑승 여부를 알려 주세요.<br><span class="bus-sub">대전 출발 시간·장소와 예식 후 복귀 시간·장소는<br>참석 인원 확인 후 별도로 안내드리겠습니다.</span></p>
         <div class="seg"><input type="radio" name="bus" id="bus-y" value="탑승"><label for="bus-y">탑승할게요</label><input type="radio" name="bus" id="bus-n" value="미탑승" checked><label for="bus-n">이용 안 해요</label></div>
         <div id="bus-count-field" class="bus-count" hidden><span class="label" id="bus-count-label">탑승 인원</span>
           <div class="stepper" role="group" aria-labelledby="bus-count-label"><button type="button" id="bus-minus" aria-label="탑승 인원 줄이기">−</button><output id="bus-out" aria-live="polite">1명</output><button type="button" id="bus-plus" aria-label="탑승 인원 늘리기">+</button></div>
