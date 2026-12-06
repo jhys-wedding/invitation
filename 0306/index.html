@@ -689,6 +689,12 @@ html.lt-on .cover.editorial .ph { width: max(120px, min(184px, calc(var(--cover-
 /* Information: a horizontal rule separates it from Location; the info block sits before the Account band */
 section[aria-labelledby="t-way"] { padding-bottom: 56px; }
 #sec-info.before-tint { padding-bottom: 72px; }
+/* RSVP: chartered bus (0306 only) */
+.bus-field { }
+.bus-note { margin: -2px 0 12px; font-size: 13px; line-height: 1.7; color: var(--muted); }
+.bus-note b { color: var(--ink); font-weight: 700; }
+.bus-sub { display: block; margin-top: 8px; font-size: 12px; line-height: 1.6; }
+.bus-count { margin-top: 14px; }
 .info-em { color: var(--ink); font-weight: 700; }
 .info-ask { margin-top: 28px; color: var(--ink); font-weight: 700; }
 /* Gallery: '+N More' over the 9th tile when there are more photos */
@@ -700,7 +706,7 @@ section[aria-labelledby="t-way"] { padding-bottom: 56px; }
 
   <header class="cover light framed editorial">
     <div class="cover-title"><p class="t1">Jae Hyeong<span class="amp">&amp;</span>Ye Sol</p><p class="t2">We're getting married</p></div>
-    <div class="ph"><span class="ph-label">메인 사진 자리 · photos/cover.jpg</span><img src="../photos/cover.jpg?v=3" alt="재형과 예솔" onerror="this.remove()"></div>
+    <div class="ph"><span class="ph-label">메인 사진 자리 · photos/cover.jpg</span><img src="photos/cover.jpg?v=2" style="object-position: 50% 4%" alt="재형과 예솔" onerror="this.remove()"></div>
     <div class="cover-info">
       <h1 class="sr-only">재형 &amp; 예솔</h1>
       <p class="when">2027.3.6.SAT · 12:00 PM</p>
@@ -865,6 +871,13 @@ section[aria-labelledby="t-way"] { padding-bottom: 56px; }
       <fieldset id="meal-field"><legend class="label">식사 여부</legend>
         <div class="seg"><input type="radio" name="meal" id="meal-y" value="식사함" checked><label for="meal-y">식사함</label><input type="radio" name="meal" id="meal-n" value="안 함"><label for="meal-n">안 함</label><input type="radio" name="meal" id="meal-u" value="미정"><label for="meal-u">미정</label></div>
       </fieldset>
+      <fieldset id="bus-field" class="bus-field"><legend class="label">대절버스 이용</legend>
+        <p class="bus-note">대전에서 출발하는 <b>왕복</b> 대절버스를 이용하실 수 있습니다.<br>좌석 준비를 위해 탑승 여부를 알려 주세요.<br><span class="bus-sub">대전 출발 시간·장소와 예식 후 복귀 시간·장소는<br>참석 인원 확인 후 별도로 안내드리겠습니다.</span></p>
+        <div class="seg"><input type="radio" name="bus" id="bus-y" value="탑승"><label for="bus-y">탑승할게요</label><input type="radio" name="bus" id="bus-n" value="미탑승" checked><label for="bus-n">이용 안 해요</label></div>
+        <div id="bus-count-field" class="bus-count" hidden><span class="label" id="bus-count-label">탑승 인원</span>
+          <div class="stepper" role="group" aria-labelledby="bus-count-label"><button type="button" id="bus-minus" aria-label="탑승 인원 줄이기">−</button><output id="bus-out" aria-live="polite">1명</output><button type="button" id="bus-plus" aria-label="탑승 인원 늘리기">+</button></div>
+        </div>
+      </fieldset>
       <button class="submit" type="submit" id="rsvp-submit">전달하기</button>
       <p class="msg" id="rsvp-msg" role="status"></p>
     </form>
@@ -886,6 +899,8 @@ section[aria-labelledby="t-way"] { padding-bottom: 56px; }
 /* ===== 설정: 실제 정보로 바꾸는 곳 ===== */
 // 갤러리 사진을 바꾸면 이 숫자를 1 올리기 (휴대폰·브라우저에 남은 예전 사진 대신 새 사진을 불러옴)
 var PHOTO_VER = 9;
+// 부모님용(0306)만 다른 갤러리 사진: 여기 적은 번호는 0306/photos 폴더의 사진을, 나머지는 메인 청첩장 사진을 씀
+var OWN_PHOTOS = ['01'];
 var CONFIG = {
   // Google Apps Script 웹 앱 URL (참석 회신·방명록 저장). 비워 두면 예시 모드.
   // 방명록 표시 여부. 다시 보이게 하려면 true 로 바꾸기
@@ -898,7 +913,7 @@ var CONFIG = {
   // 월은 실제보다 1 작게 (3월 → 2)
   WEDDING: new Date(2027, 2, 6, 12, 0),
   // 갤러리 사진: photos/01.jpg … 16.jpg (작은 미리보기는 photos/thumbs/ 에 같은 이름으로)
-  PHOTOS: Array.from({ length: 16 }, function (_, i) { return '../photos/' + String(i + 1).padStart(2, '0') + '.jpg?v=' + PHOTO_VER; }),
+  PHOTOS: Array.from({ length: 16 }, function (_, i) { var n = String(i + 1).padStart(2, '0'); return (OWN_PHOTOS.indexOf(n) > -1 ? 'photos/' : '../photos/') + n + '.jpg?v=' + PHOTO_VER; }),
   // tel 을 채우면 '연락하기' 버튼이 나타납니다
   CONTACTS: [
     { side: '신랑측', people: [
@@ -1237,11 +1252,18 @@ var CONFIG = {
 
   // RSVP
   var form = $('rsvp'), n = 1, out = $('count-out'), minus = $('count-minus'), plus = $('count-plus');
-  function renderCount() { out.textContent = n + '명'; minus.disabled = n <= 1; plus.disabled = n >= 6; }
+  var bn = 1, busOut = $('bus-out'), busMinus = $('bus-minus'), busPlus = $('bus-plus');
+  function renderBus() { if (bn > n) bn = n; busOut.textContent = bn + '명'; busMinus.disabled = bn <= 1; busPlus.disabled = bn >= n; }
+  function renderCount() { out.textContent = n + '명'; minus.disabled = n <= 1; plus.disabled = n >= 6; if (typeof renderBus === 'function' && busOut) renderBus(); }
   minus.addEventListener('click', function () { if (n > 1) { n--; renderCount(); } });
   plus.addEventListener('click', function () { if (n < 6) { n++; renderCount(); } });
   renderCount();
-  function syncAttend() { var y = form.attend.value === '참석'; $('count-field').hidden = !y; $('meal-field').hidden = !y; }
+  function syncBus() { $('bus-count-field').hidden = form.bus.value !== '탑승'; }
+  function syncAttend() { var y = form.attend.value === '참석'; $('count-field').hidden = !y; $('meal-field').hidden = !y; $('bus-field').hidden = !y; }
+  busMinus.addEventListener('click', function () { if (bn > 1) { bn--; renderBus(); } });
+  busPlus.addEventListener('click', function () { if (bn < n) { bn++; renderBus(); } });
+  form.querySelectorAll('input[name="bus"]').forEach(function (r) { r.addEventListener('change', syncBus); });
+  renderBus(); syncBus();
   form.querySelectorAll('input[name="attend"]').forEach(function (r) { r.addEventListener('change', syncAttend); });
   syncAttend();
   var rMsg = $('rsvp-msg'), rSubmit = $('rsvp-submit');
@@ -1252,7 +1274,7 @@ var CONFIG = {
     var y = form.attend.value === '참석';
     if (!CONFIG.ENDPOINT) { rMsg.className = 'msg'; rMsg.textContent = '예시 화면이라 회신이 저장되지 않습니다.'; return; }
     rSubmit.disabled = true; rMsg.className = 'msg'; rMsg.textContent = '전달하는 중입니다.';
-    post({ type: 'rsvp', side: form.side.value, name: name, attend: form.attend.value, count: y ? n : 0, meal: y ? form.meal.value : '-' }).then(function () {
+    post({ type: 'rsvp', side: form.side.value, name: name, attend: form.attend.value, count: y ? n : 0, meal: y ? form.meal.value : '-', bus: y ? form.bus.value : '-', busCount: y && form.bus.value === '탑승' ? bn : 0, from: '0306' }).then(function () {
       rMsg.textContent = ''; close($('dlg-rsvp'));
       showToast(y ? '참석 의사를 전달했습니다. 감사합니다' : '마음 써 주셔서 감사합니다');
     }, function () { rMsg.className = 'msg err'; rMsg.textContent = '전달하지 못했습니다. 인터넷 연결을 확인하고 다시 눌러 주세요.'; })
